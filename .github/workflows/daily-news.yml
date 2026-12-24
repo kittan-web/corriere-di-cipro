@@ -1,0 +1,39 @@
+name: Aggiorna Notizie Cipro (Ogni Giorno)
+
+on:
+  schedule:
+    # Ogni giorno alle 06:00 UTC (08:00 ora invernale / 09:00 ora estiva di Cipro)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Scarica e traduci le notizie di Cipro
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/update-news.mjs
+
+      - name: Commit e push se ci sono nuove notizie
+        run: |
+          git config user.name "Corriere di Cipro Bot"
+          git config user.email "bot@corriere-di-cipro.local"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica in data/news.json"
+          else
+            git commit -m "chore(news): aggiornamento quotidiano $(date -u +'%Y-%m-%d')"
+            git push
+          fi

@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corriere di Cipro — Il Quotidiano degli Italiani a Cipro</title>
+  <meta name="description" content="Giornale web indipendente in italiano su Cipro: cronaca, economia, immobiliare, fisco Non-Dom, GESY, vita quotidiana ed eventi a Nicosia, Limassol, Larnaca e Paphos." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #faf9f6;
+      --content: #ffffff;
+      --card: #f5f3ee;
+      --sidebar: #efece5;
+      --border: #dfd9ce;
+      --card-border: #e5e0d6;
+      --foreground: #171614;
+      --muted-foreground: #5c5850;
+      --placeholder: #8b857b;
+      --code-foreground: #292524;
+      --primary: #0f4c81;
+      --primary-foreground: #ffffff;
+      --secondary: #e7e2d8;
+      --secondary-foreground: #1c1917;
+      --accent: #0f766e;
+      --link: #0f4c81;
+      --success: #15803d;
+      --warning: #b45309;
+      --error: #b91c1c;
+      --chart-1: #0f4c81;
+      --chart-2: #0f766e;
+      --chart-3: #15803d;
+      --chart-4: #b45309;
+      --chart-5: #be123c;
+      --chart-6: #0369a1;
+      color-scheme: light;
+    }
+
+    html.dark {
+      --background: #121316;
+      --content: #17191e;
+      --card: #1d2026;
+      --sidebar: #15171c;
+      --border: #2c303a;
+      --card-border: #262a33;
+      --foreground: #f1efe9;
+      --muted-foreground: #9ea3ad;
+      --placeholder: #6e7480;
+      --code-foreground: #e5e7eb;
+      --primary: #4ea1e8;
+      --primary-foreground: #0b111a;
+      --secondary: #262a33;
+      --secondary-foreground: #f1efe9;
+      --accent: #2dd4bf;
+      --link: #6cb4f0;
+      --success: #4ade80;
+      --warning: #fbbf24;
+      --error: #f87171;
+      --chart-1: #60a5fa;
+      --chart-2: #2dd4bf;
+      --chart-3: #4ade80;
+      --chart-4: #fbbf24;
+      --chart-5: #fb7185;
+      --chart-6: #38bdf8;
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+    .font-editorial {
+      font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Times New Roman', serif;
+      letter-spacing: -0.015em;
+    }
+    .double-rule {
+      border-top: 2px solid var(--foreground);
+      border-bottom: 1px solid var(--border);
+    }
+    .article-card {
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+    .article-card:hover {
+      background-color: color-mix(in srgb, var(--foreground) 2.5%, var(--card));
+      border-color: color-mix(in srgb, var(--foreground) 22%, var(--border));
+    }
+    .article-card:hover .card-headline {
+      color: var(--link);
+    }
+    .tab-active {
+      color: var(--foreground);
+      border-bottom: 2px solid var(--primary);
+      font-weight: 600;
+    }
+    .tab-idle {
+      color: var(--muted-foreground);
+      border-bottom: 2px solid transparent;
+    }
+    .tab-idle:hover {
+      color: var(--foreground);
+    }
+    .pill-cat {
+      background: color-mix(in srgb, var(--cat-color, var(--primary)) 13%, transparent);
+      color: var(--cat-color, var(--primary));
+    }
+    .reader-prose p {
+      margin-bottom: 1rem;
+      line-height: 1.75;
+    }
+    .reader-prose p:first-of-type::first-letter {
+      float: left;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 3.1rem;
+      line-height: 0.85;
+      padding-right: 0.55rem;
+      padding-top: 0.15rem;
+      font-weight: 700;
+      color: var(--foreground);
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb {
+      background: color-mix(in srgb, var(--muted-foreground) 30%, transparent);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="border-b border-[var(--border)] bg-[var(--sidebar)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-10 flex items-center justify-between gap-3 text-xs">
+      <div class="flex items-center gap-3 min-w-0 overflow-x-auto whitespace-nowrap">
+        <span id="edition-date" class="font-medium text-[var(--foreground)]">Giovedì 24 Dicembre 2026</span>
+        <span class="text-[var(--muted-foreground)] hidden sm:inline">·</span>
+        <span id="edition-updated" class="text-[var(--muted-foreground)] hidden sm:inline">Aggiornamento automatico giornaliero (08:00 EET)</span>
+        <span class="text-[var(--muted-foreground)] hidden md:inline">·</span>
+        <span id="city-bar-weather" class="text-[var(--muted-foreground)] hidden md:inline">Limassol 16°C · Nicosia 13°C · Larnaca 17°C · Paphos 17°C</span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-toggle-theme" type="button" class="px-2 py-1 rounded text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--card)] transition-colors" title="Cambia tema Chiaro/Scuro">Tema</button>
+        <button id="btn-open-guide" type="button" class="px-2 py-1 rounded text-xs font-medium text-[var(--link)] hover:bg-[var(--card)] transition-colors">
+          Numeri utili
+        </button>
+        <button id="btn-view-saved" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] text-xs font-medium transition-colors">
+          <svg class="w-3.5 h-3.5 text-[var(--primary)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span>Salvati (<span id="saved-count" class="tabular-nums">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDITORIAL MASTHEAD -->
+  <header class="bg-[var(--content)] border-b border-[var(--border)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-5 pb-4">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-[var(--card-border)]">
+        <div>
+          <div class="text-xs uppercase tracking-widest text-[var(--muted-foreground)] font-medium mb-1">
+            Quotidiano indipendente della comunità italiana sull'isola
+          </div>
+          <h1 class="font-editorial text-3xl sm:text-5xl font-bold tracking-tight text-[var(--foreground)] leading-none">
+            Corriere di Cipro
+          </h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- City Filter -->
+          <div class="inline-flex items-center gap-1.5 bg-[var(--card)] border border-[var(--border)] rounded-lg px-2.5 h-9 text-xs">
+            <span class="text-[var(--muted-foreground)]">Città:</span>
+            <select id="select-city" aria-label="Filtra per città" class="bg-transparent text-[var(--foreground)] font-medium focus:outline-none">
+              <option value="tutte">Tutta l'isola</option>
+              <option value="Nicosia">Nicosia</option>
+              <option value="Limassol">Limassol</option>
+              <option value="Larnaca">Larnaca</option>
+              <option value="Paphos">Paphos</option>
+            </select>
+          </div>
+          <!-- Search -->
+          <div class="relative flex-1 sm:flex-none">
+            <svg class="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-[var(--muted-foreground)] pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="input-search" type="search" placeholder="Cerca notizie, fisco, GESY..." class="w-full sm:w-56 h-9 pl-8 pr-3 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION TABS -->
+      <nav id="section-nav" class="flex items-center gap-1 sm:gap-5 overflow-x-auto whitespace-nowrap pt-2 -mb-4" aria-label="Sezioni del giornale"></nav>
+    </div>
+  </header>
+
+  <!-- BREAKING NEWS / ULTIM'ORA BAR -->
+  <div class="border-b border-[var(--border)] bg-[var(--card)]/70">
+    <div id="breaking-bar" class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-3 text-xs overflow-x-auto whitespace-nowrap"></div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-10">
+
+    <!-- ACTIVE FILTER BANNER -->
+    <div id="filter-banner" class="hidden p-3 rounded-xl bg-[var(--card)] border border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs">
+      <span id="filter-banner-text" class="text-[var(--muted-foreground)]"></span>
+      <button id="btn-reset-filters" type="button" class="text-[var(--link)] hover:underline font-medium">Mostra tutta la Prima Pagina</button>
+    </div>
+
+    <!-- FRONT PAGE / SECTION ARTICLES AREA -->
+    <section id="editorial-grid" aria-label="Articoli principali"></section>
+
+    <!-- MACRO CYPRUS SNAPSHOT + CITY COST COMPARATOR -->
+    <section id="cyprus-data-section" class="pt-6 double-rule pb-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-[var(--primary)]">Osservatorio Economico &amp; Residenziale</span>
+          <h2 class="font-editorial text-2xl font-bold mt-0.5">Cipro in cifre: economia e costo della vita (fine 2026)</h2>
+        </div>
+        <div class="inline-flex items-center p-1 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs self-start">
+          <button data-household="single" type="button" class="px-3 py-1 rounded-md font-medium bg-[var(--primary)] text-[var(--primary-foreground)] transition-colors">Single</button>
+          <button data-household="family" type="button" class="px-3 py-1 rounded-md font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">Famiglia (4)</button>
+        </div>
+      </div>
+
+      <!-- 4 Macro KPI Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">PIL Cipro 2026 (stima UE)</div>
+          <div class="font-editorial text-2xl font-bold mt-1 text-[var(--success)] tabular-nums">+3,4%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">Q3 confermato al +3,1% a/a</div>
+        </div>
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Debito / PIL 2026</div>
+          <div class="font-editorial text-2xl font-bold mt-1 tabular-nums">46,3%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">In calo dal 52,3% del 2025</div>
+        </div>
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Disoccupazione</div>
+          <div class="font-editorial text-2xl font-bold mt-1 tabular-nums">3,8%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">Avanzo di bilancio +2,9% PIL</div>
+        </div>
+        <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)]">
+          <div class="text-xs text-[var(--muted-foreground)]">Inflazione &amp; Benzina 95</div>
+          <div class="font-editorial text-2xl font-bold mt-1 text-[var(--warning)] tabular-nums">3,9%</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1">Benzina media ~€1,76/litro</div>
+        </div>
+      </div>
+
+      <!-- City Comparison Table / Cards -->
+      <div id="city-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
+    </section>
+
+    <!-- PRACTICAL GUIDE FOR ITALIANS IN CYPRUS -->
+    <section id="expat-desk-section" class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">Sportello Italiani a Cipro</span>
+          <h2 class="font-editorial text-2xl font-bold mt-0.5">Bussola pratica per chi vive o si trasferisce sull'isola</h2>
+        </div>
+        <span class="text-xs text-[var(--muted-foreground)]">Schede sintetiche verificate · Clicca per approfondire</span>
+      </div>
+      <div id="guide-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+    </section>
+
+    <!-- COMMUNITY TIPS & NEWSLETTER -->
+    <section class="grid grid-cols-1 lg:grid-cols-5 gap-5 pt-4 border-t border-[var(--border)]">
+      <!-- Newsletter -->
+      <div class="lg:col-span-3 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-3">
+        <div class="text-xs font-semibold uppercase tracking-widest text-[var(--primary)]">Rassegna Mattutina · Ogni giorno alle 08:00 EET</div>
+        <h3 class="font-editorial text-xl font-bold">Ricevi «Cipro in 5 minuti» nella tua casella</h3>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+          Le notizie di cronaca locale, le scadenze fiscali e burocratiche (MEU1, GESY, fisco) e gli eventi del weekend a Limassol, Nicosia, Larnaca e Paphos, già tradotti e spiegati in italiano.
+        </p>
+        <form id="form-newsletter" class="flex flex-col sm:flex-row gap-2 pt-1">
+          <input id="input-email" type="email" required placeholder="la-tua-email@esempio.it" class="flex-1 h-9 px-3 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          <select id="select-nl-city" aria-label="Città di interesse" class="h-9 px-2.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="Tutta l'isola">Tutta l'isola</option>
+            <option value="Limassol">Focus Limassol</option>
+            <option value="Nicosia">Focus Nicosia</option>
+            <option value="Larnaca">Focus Larnaca</option>
+            <option value="Paphos">Focus Paphos</option>
+          </select>
+          <button type="submit" class="h-9 px-4 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition-opacity shrink-0">
+            Iscriviti gratis
+          </button>
+        </form>
+        <div id="nl-feedback" class="hidden text-xs font-medium text-[var(--success)]"></div>
+      </div>
+
+      <!-- Community Signal Box -->
+      <div class="lg:col-span-2 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-3">
+        <div class="text-xs font-semibold uppercase tracking-widest text-[var(--muted-foreground)]">Segnala alla redazione</div>
+        <h3 class="font-editorial text-lg font-bold">Hai una notizia o un evento italiano a Cipro?</h3>
+        <form id="form-tip" class="space-y-2">
+          <div class="grid grid-cols-2 gap-2">
+            <input id="tip-title" required maxlength="70" placeholder="Titolo breve..." class="h-8 px-2.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            <select id="tip-city" aria-label="Città segnalazione" class="h-8 px-2 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)]">
+              <option value="Limassol">Limassol</option>
+              <option value="Nicosia">Nicosia</option>
+              <option value="Larnaca">Larnaca</option>
+              <option value="Paphos">Paphos</option>
+            </select>
+          </div>
+          <textarea id="tip-body" required rows="2" maxlength="240" placeholder="Descrivi brevemente cosa succede (es. sciopero bus, nuovo evento, avviso uffici)..." class="w-full p-2.5 rounded-lg text-xs bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)] resize-none"></textarea>
+          <button type="submit" class="w-full h-8 rounded-lg text-xs font-semibold bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-90 border border-[var(--border)] transition-opacity">
+            Pubblica in bacheca lettori
+          </button>
+        </form>
+        <div id="community-tips-list" class="space-y-1.5 pt-1"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-[var(--border)] bg-[var(--sidebar)] mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <div>
+        <span class="font-editorial font-bold text-sm text-[var(--foreground)]">Corriere di Cipro</span>
+        <span class="mx-2">·</span>
+        <span>Informazione indipendente in italiano su cronaca, economia, immobiliare e servizi a Cipro.</span>
+      </div>
+      <div>Fonti di riferimento: Commissione UE, Banca Centrale di Cipro, CySEC, Gov.cy, Eurostat · Edizione Dicembre 2026</div>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER MODAL -->
+  <div id="modal-article" class="hidden fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-6 bg-black/60" role="dialog" aria-modal="true" aria-labelledby="reader-headline">
+    <div class="w-full max-w-3xl max-h-[90vh] rounded-xl bg-[var(--content)] border border-[var(--border)] shadow-2xl overflow-hidden flex flex-col">
+      <div class="h-12 px-4 sm:px-6 border-b border-[var(--border)] bg-[var(--card)] flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="reader-cat" class="px-2 py-0.5 rounded text-xs font-semibold uppercase tracking-wide"></span>
+          <span id="reader-city" class="text-xs text-[var(--muted-foreground)] truncate"></span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btn-reader-save" type="button" class="h-7 px-2.5 rounded-md text-xs font-medium bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors">
+            Salva
+          </button>
+          <button id="btn-reader-share" type="button" class="h-7 px-2.5 rounded-md text-xs font-medium bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors">
+            Copia sintesi
+          </button>
+          <button id="btn-close-article" type="button" class="p-1.5 rounded-md hover:bg-[var(--sidebar)] text-[var(--muted-foreground)]" aria-label="Chiudi articolo">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="reader-body" class="flex-1 overflow-y-auto px-5 sm:px-8 py-6 space-y-5"></div>
+    </div>
+  </div>
+
+  <!-- USEFUL NUMBERS & CONTACTS MODAL -->
+  <div id="modal-contacts" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60" role="dialog" aria-modal="true" aria-labelledby="modal-contacts-title">
+    <div class="w-full max-w-lg rounded-xl bg-[var(--card)] border border-[var(--border)] shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-[var(--border)] flex items-center justify-between">
+        <h3 id="modal-contacts-title" class="font-editorial text-base font-bold">Numeri Utili &amp; Emergenze a Cipro</h3>
+        <button id="btn-close-contacts" type="button" class="p-1 rounded hover:bg-[var(--sidebar)] text-[var(--muted-foreground)]" aria-label="Chiudi">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-5 space-y-3 text-xs">
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Emergenze UE (Polizia / Ambulanza / Vigili)</div>
+            <div class="text-lg font-bold font-mono text-[var(--error)] mt-0.5">112 / 199</div>
+          </div>
+          <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-[var(--muted-foreground)]">Assistenza Sanitaria GESY (GHS)</div>
+            <div class="text-lg font-bold font-mono text-[var(--primary)] mt-0.5">17000</div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+          <div class="font-semibold text-[var(--foreground)]">Ambasciata d'Italia a Nicosia</div>
+          <div class="text-[var(--muted-foreground)]">25th March Street, 11 · 2408 Engomi, Nicosia</div>
+          <div class="text-[var(--muted-foreground)]">Servizi consolari: iscrizione AIRE, passaporti, CIE, emergenze cittadini italiani.</div>
+        </div>
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-1.5">
+          <div class="font-semibold text-[var(--foreground)]">Portali Governativi &amp; Trasporti</div>
+          <ul class="space-y-1 text-[var(--muted-foreground)] list-disc list-inside">
+            <li><strong class="text-[var(--foreground)]">Gov.cy &amp; Digital Citizen:</strong> documenti digitali, patente e certificati</li>
+            <li><strong class="text-[var(--foreground)]">Aeroporti internazionali:</strong> Larnaca (LCA) e Paphos (PFO) — collegamenti diretti con l'Italia</li>
+            <li><strong class="text-[var(--foreground)]">Autobus locali:</strong> Cyprus Public Transport (Nicosia/Larnaca), EMEL (Limassol), OSYPA (Paphos)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const SAVED_KEY = 'corriere_cipro_saved_v1';
+      const TIPS_KEY = 'corriere_cipro_tips_v1';
+
+      const SECTIONS = [
+        { id: 'prima-pagina', label: 'Prima Pagina' },
+        { id: 'Economia', label: 'Economia' },
+        { id: 'Cronaca', label: 'Cronaca' },
+        { id: 'Immobiliare', label: 'Immobiliare' },
+        { id: 'Fisco & Burocrazia', label: 'Fisco & Burocrazia' },
+        { id: 'Vita & Eventi', label: 'Vita & Eventi' },
+        { id: 'salvati', label: 'Salvati' }
+      ];
+
+      const CAT_COLORS = {
+        'Economia': 'var(--chart-1)',
+        'Cronaca': 'var(--chart-5)',
+        'Immobiliare': 'var(--chart-4)',
+        'Fisco & Burocrazia': 'var(--chart-2)',
+        'Vita & Eventi': 'var(--chart-3)'
+      };
+
+      let ARTICLES = [
+        {
+          id: 'pil-2026-bollette',
+          lead: true,
+          category: 'Economia',
+          city: 'Nicosia',
+          date: '23 Dicembre 2026',
+          readMin: 4,
+          author: 'Redazione Economia',
+          headline: 'Cipro corre ancora (+3,4% nel 2026), ma la Banca Centrale avverte: rischio rincari luce e carburanti in primavera',
+          summary: 'PIL confermato al +3,1% nel terzo trimestre, debito pubblico sceso al 46,3% e disoccupazione al minimo storico del 3,8%. Restano sotto osservazione i costi energetici con la scadenza delle agevolazioni IVA a marzo 2027.',
+          takeaway: 'Per famiglie e professionisti italiani residenti sull\'isola il mercato del lavoro resta solido e i conti pubblici sono tra i più sani d\'Europa, ma conviene pianificare un possibile aumento di bollette elettriche e benzina da fine marzo 2027 se il governo non prorogherà gli sconti.',
+          body: [
+            'L\'economia cipriota chiude il 2026 confermandosi tra le più dinamiche dell\'Eurozona. Secondo i dati consolidati del terzo trimestre e le stime autunnali della Commissione Europea, il PIL cresce del 3,1% su base annua nel Q3 (con una proiezione per l\'intero 2026 al +3,4%), trainato dai consumi interni, dal settore delle costruzioni e soprattutto dall\'export di servizi ICT, tecnologia e finanza.',
+            'Ancora più rilevante il fronte dei conti pubblici: dopo essere sceso sotto la soglia del 60% già nel 2025, il rapporto debito/PIL è atteso al 46,3% a fine 2026, accompagnato da un avanzo di bilancio del 2,9% nonostante il peso della riforma fiscale e delle misure di sostegno energetico.',
+            'Tuttavia, nel rapporto pubblicato il 23 dicembre, la Banca Centrale di Cipro invita alla prudenza sul fronte prezzi. L\'inflazione 2026 è salita attorno al 3,9% sotto la spinta dei costi energetici e delle tensioni geopolitiche nel Medio Oriente, che avevano già rallentato parzialmente i flussi turistici nella prima metà dell\'anno.',
+            'Il nodo pratico per chi vive sull\'isola riguarda la primavera 2027: salvo nuove proroghe parlamentari, a fine marzo 2027 scadranno sia l\'IVA ridotta sull\'elettricità sia le accise ribassate sui carburanti (a fine aprile per il gasolio da riscaldamento). Un passaggio che inciderebbe direttamente sul budget mensile delle famiglie residenti.'
+          ]
+        },
+        {
+          id: 'patente-digitale-expat',
+          category: 'Fisco & Burocrazia',
+          city: 'Nicosia',
+          date: '23 Dicembre 2026',
+          readMin: 3,
+          author: 'Sportello Expats',
+          headline: 'Patente di guida digitale su «Digital Citizen»: accesso esteso anche ai residenti stranieri permanenti',
+          summary: 'Il Vice Ministero per la Ricerca e l\'Innovazione sblocca il formato digitale della patente cipriota sull\'app ufficiale governativa per i cittadini esteri con residenza sull\'isola.',
+          takeaway: 'Se hai già convertito la patente italiana in patente cipriota e possiedi un profilo verificato su CY Login, ora puoi caricarla sullo smartphone tramite l\'app Digital Citizen ed esibirla nei controlli su territorio cipriota.',
+          body: [
+            'Una novità molto attesa dalla comunità italiana e internazionale residente a Cipro: il Vice Ministero della Ricerca, Innovazione e Politica Digitale ha annunciato l\'estensione della patente di guida digitale tramite l\'app governativa Digital Citizen anche ai cittadini stranieri residenti permanenti.',
+            'Finora il servizio era accessibile principalmente ai cittadini ciprioti con carta d\'identità locale. Con l\'aggiornamento di dicembre, chi possiede una patente cipriota valida e un account CY Login verificato può attivare la versione digitale direttamente dal proprio telefono, insieme al certificato MOT e alla tassa di circolazione.',
+            'Attenzione a due dettagli pratici: la versione digitale ha piena validità all\'interno della Repubblica di Cipro, mentre per guidare all\'estero (incluso il rientro in Italia per le vacanze) resta obbligatorio portare con sé il documento fisico. Inoltre, chi guida ancora con patente italiana valida non deve ancora fare nulla fino alla scadenza o al rinnovo locale.'
+          ]
+        },
+        {
+          id: 'immobiliare-terreni-2026',
+          category: 'Immobiliare',
+          city: 'Limassol',
+          date: '19 Dicembre 2026',
+          readMin: 4,
+          author: 'Marco Ferri',
+          headline: 'Immobiliare e affitti a Cipro: €686 milioni in compravendite terreni, Limassol la più cara ma Larnaca accelera',
+          summary: 'Analisi Landbank Analytics sui primi nove mesi del 2026: Nicosia guida per volume di transazioni, Limassol per valore totale, mentre Aradippou e l\'area di Larnaca diventano la prima alternativa per chi cerca prezzi sostenibili.',
+          takeaway: 'Un bilocale in centro a Limassol viaggia attorno a €1.488/mese (€4.950/m² in acquisto), contro i ~€703/mese di Nicosia e ~€1.130/mese di Paphos. Per chi lavora da remoto, Larnaca e Paphos offrono oggi il miglior equilibrio tra mare, voli diretti e costo della vita.',
+          body: [
+            'Il mercato immobiliare cipriota continua a correre a due velocità. Secondo i dati diffusi da Landbank Analytics, nei primi nove mesi del 2026 le rivendite di lotti e terreni hanno raggiunto quota €686,6 milioni: Nicosia è prima per numero di atti conclusi, mentre Limassol concentra il valore economico più elevato dell\'intera isola.',
+            'A sorprendere è la crescita di Aradippou, alle porte di Larnaca, diventata il singolo comune più vivace per numero di compravendite. La ragione è evidente per chi cerca casa: a Limassol il canone medio di un appartamento con una camera da letto in centro sfiora ormai i €1.488 al mese (circa €1.305 fuori centro), spinto dalla forte presenza di aziende tech, shipping e finanza internazionale.',
+            'Molto diverso il quadro nella capitale Nicosia, dove un appartamento analogo in centro si aggira intorno ai €703/mese con prezzi d\'acquisto attorno ai €2.760/m², ideale per studenti, dipendenti pubblici e famiglie orientate ai servizi. Paphos (~€1.130/mese in centro, ~€790 fuori centro) e Larnaca restano invece le mete predilette da smart worker e pensionati italiani grazie ai collegamenti aerei diretti e a ritmi più rilassati.'
+          ]
+        },
+        {
+          id: 'vasiliko-energia-2029',
+          category: 'Cronaca',
+          city: 'Limassol',
+          date: '23 Dicembre 2026',
+          readMin: 3,
+          author: 'Elena Conti',
+          headline: 'Energia, il governo conferma il terminale gas di Vasiliko entro il 2029 nonostante l\'allarme picchi da 300MW',
+          summary: 'Il Ministro dell\'Energia Michael Damianos ribadisce la tabella di marcia per l\'infrastruttura strategica destinata ad abbattere il costo della corrente elettrica sull\'isola.',
+          takeaway: 'Fino all\'entrata in funzione del gas naturale e dell\'interconnessione elettrica, i mesi estivi di picco (luglio–agosto) restano sensibili al carico dei condizionatori: per chi acquista o ristruttura casa, i bandi governativi sul fotovoltaico domestico restano un investimento ad altissimo ritorno.',
+          body: [
+            'Il dossier energia resta uno dei temi più sentiti nella cronaca cipriota di fine anno. Il Ministro dell\'Energia Michael Damianos ha ribadito il 23 dicembre che il completamento del terminale di rigassificazione di Vasiliko resta fissato entro la fine del 2029, nonostante i richiami tecnici sul rischio di uno squilibrio fino a 300MW nei picchi estivi di domanda.',
+            'Cipro, essendo una rete elettrica isolata ancora fortemente dipendente da combustibili pesanti, paga da anni tariffe elettriche tra le più alte del Mediterraneo. L\'arrivo del gas naturale e l\'espansione del fotovoltaico con sistemi di accumulo rappresentano la chiave per ridurre strutturalmente le bollette di famiglie e imprese.',
+            'Nel frattempo, i gestori locali accelerano l\'installazione di contatori intelligenti (smart meter) tra Nicosia, Limassol, Larnaca e Paphos per migliorare il monitoraggio dei consumi e favorire fasce tariffarie più flessibili.'
+          ]
+        },
+        {
+          id: 'ue-trasparenza-salariale',
+          category: 'Economia',
+          city: 'Nicosia',
+          date: '18 Dicembre 2026',
+          readMin: 3,
+          author: 'Redazione Economia',
+          headline: 'Stipendi e lavoro: procedura d\'infrazione UE contro Cipro sui ritardi nella trasparenza salariale',
+          summary: 'Bruxelles richiama Nicosia per il mancato recepimento nazionale della direttiva europea sulla trasparenza delle retribuzioni. Cresce intanto l\'attesa per il pieno effetto del COLA nel 2027.',
+          takeaway: 'La direttiva obbligherà presto le aziende cipriote (inclusi i grandi hub tech e FinTech di Limassol) a indicare le fasce retributive già negli annunci di lavoro e a garantire parità salariale trasparente.',
+          body: [
+            'La Commissione Europea ha aperto una procedura d\'infrazione nei confronti di Cipro per il mancato recepimento tempestivo delle norme comunitarie sulla trasparenza salariale. Il provvedimento riaccende il dibattito sul mercato del lavoro cipriota, dove la disoccupazione resta molto bassa (3,8%) ma permangono divari retributivi tra settori e genere.',
+            'Per i numerosi professionisti italiani impiegati nelle aziende IT, finanziarie e marittime dell\'isola, l\'arrivo della normativa significherà maggiore chiarezza già in fase di colloquio, con l\'obbligo per i datori di lavoro di dichiarare il range salariale prima dell\'assunzione.',
+            'Sul fronte redditi, intanto, le previsioni europee segnalano una crescita più sostenuta dei salari reali nel 2027 grazie alla piena entrata a regime dell\'adeguamento automatico al costo della vita (COLA) e alla riforma delle pensioni prevista tra il 2026 e il 2029.'
+          ]
+        },
+        {
+          id: 'cysec-mica-crypto',
+          category: 'Fisco & Burocrazia',
+          city: 'Limassol',
+          date: '19 Dicembre 2026',
+          readMin: 3,
+          author: 'Redazione Economia',
+          headline: 'Avviso CySEC agli investitori crypto a Cipro: «Controllate che le piattaforme abbiano licenza europea MiCA»',
+          summary: 'L\'autorità di vigilanza finanziaria cipriota rilancia l\'allerta ESMA: chi usa exchange non autorizzati rischia difficoltà nel recupero dei fondi.',
+          takeaway: 'Cipro ospita numerose società FinTech e broker UE, ma prima di depositare fondi su piattaforme crypto è essenziale controllare il registro pubblico CySEC / ESMA per assicurarsi che il fornitore sia autorizzato MiCA.',
+          body: [
+            'La Cyprus Securities and Exchange Commission (CySEC) ha diffuso un richiamo formale, in linea con l\'avvertimento dell\'autorità europea ESMA, rivolto a tutti i risparmiatori e investitori residenti sull\'isola che operano in cripto-attività.',
+            'Con la piena entrata in vigore del regolamento europeo MiCA (Markets in Crypto-Assets), operare tramite piattaforme prive di autorizzazione comunitaria espone gli utenti all\'assenza delle tutele di legge e a possibili blocchi nel recupero dei capitali in caso di insolvenza.',
+            'L\'autorità invita quindi a verificare sempre lo stato regolamentare del proprio intermediario sui registri ufficiali CySEC ed ESMA, un promemoria particolarmente utile per i tanti freelance e investitori tech trasferitisi tra Limassol e Nicosia.'
+          ]
+        },
+        {
+          id: 'natale-eventi-dicembre',
+          category: 'Vita & Eventi',
+          city: 'Larnaca',
+          date: '22 Dicembre 2026',
+          readMin: 2,
+          author: 'Chiara Moretti',
+          headline: 'Natale 2026 a Cipro: dai mercatini di Piazza Zouhouri al teatro di Santo Stefano tra Nicosia e Larnaca',
+          summary: 'Clima mite sul mare e atmosfera natalizia nei villaggi dei monti Troodos: gli appuntamenti culturali e per famiglie durante le festività di fine dicembre.',
+          takeaway: 'Ideale per le vacanze in famiglia: mare e passeggiate a 17°C a Larnaca e Limassol al mattino, villaggi natalizi nei monti Troodos (Platres, Kalopanayiotis, Lefkara) o spettacoli teatrali la sera del 26 dicembre.',
+          body: [
+            'Il Natale a Cipro conserva quel contrasto unico che conquista tanti italiani sull\'isola: passeggiate sul lungomare di Finikoudes o Limassol Marina con 16–17 gradi a mezzogiorno, e camini accesi nei villaggi natalizi dei monti Troodos a meno di un\'ora d\'auto.',
+            'Dopo l\'intensa settimana dei mercatini natalizi in Piazza Zouhouri a Larnaca e lungo il lungomare di Limassol, il calendario culturale prosegue per tutto il ponte di Santo Stefano: il 26 dicembre torna in scena il musical familiare «Cinderella» al Satiriko Theatre di Nicosia, con ulteriori repliche al teatro municipale G. Lykourgos di Larnaca.',
+            'Per la comunità italiana non mancano inoltre gli incontri informali tra Larnaca, Limassol e la capitale, oltre ai voli diretti invernali che collegano agilmente Larnaca e Paphos con Roma, Milano, Bergamo e Venezia.'
+          ]
+        },
+        {
+          id: 'ecosistema-tech-doers',
+          category: 'Economia',
+          city: 'Limassol',
+          date: '23 Dicembre 2026',
+          readMin: 3,
+          author: 'Marco Ferri',
+          headline: 'Startup e tech a Cipro: connettività gigabit ai vertici UE, ma la sfida del 2027 è l\'adozione dell\'AI nelle PMI',
+          summary: 'Il Digital Decade Report 2026 della Commissione Europea promuove la rete fibra e l\'ecosistema startup cipriota (trainato da eventi come il Doers Summit di Limassol), ma segnala spazi di crescita sull\'AI aziendale.',
+          takeaway: 'Per sviluppatori, designer e consulenti AI italiani che vivono a Cipro, la bassa adozione di AI tra le PMI locali rappresenta una delle migliori opportunità professionali e imprenditoriali del 2027.',
+          body: [
+            'Secondo il Digital Decade Country Report 2026 pubblicato dalla Commissione Europea, Cipro vanta oggi una delle coperture in fibra gigabit più diffuse del continente e un ecosistema startup sempre più riconosciuto a livello internazionale, celebrato anche da iniziative nate sull\'isola come il Doers Summit di Limassol.',
+            'Tre quarti delle piccole e medie imprese cipriote hanno ormai raggiunto una maturità digitale di base e adottano soluzioni cloud, ma il rapporto evidenzia un punto chiaro: l\'integrazione concreta dell\'intelligenza artificiale nei processi delle PMI resta ancora lenta.',
+            'La roadmap digitale nazionale mette sul piatto quasi €1 miliardo (2,96% del PIL) in misure di digitalizzazione. Un segnale diretto per freelance, agenzie web e startup tech guidate da italiani tra Limassol, Nicosia e Paphos: la domanda di automazione e soluzioni AI pratiche nel 2027 è destinata a crescere.'
+          ]
+        }
+      ];
+
+      const CITIES = [
+        {
+          name: 'Limassol',
+          vibe: 'Hub Business, Tech & Mare',
+          rentCenter: 1488,
+          rentOut: 1305,
+          buySqm: 4952,
+          livingSingle: 929,
+          livingFamily: 3334,
+          note: 'Massima concentrazione di aziende IT, finanza, scuole internazionali e comunità expat. La città più cara dell\'isola.'
+        },
+        {
+          name: 'Nicosia',
+          vibe: 'Capitale, Università & Uffici',
+          rentCenter: 703,
+          rentOut: 614,
+          buySqm: 2763,
+          livingSingle: 854,
+          livingFamily: 3054,
+          note: 'Affitti e prezzi al m² più accessibili, sede dell\'Ambasciata d\'Italia, ministeri e principali università. Estati molto calde.'
+        },
+        {
+          name: 'Larnaca',
+          vibe: 'Aeroporto, Mare & Equilibrio',
+          rentCenter: 940,
+          rentOut: 740,
+          buySqm: 2980,
+          livingSingle: 829,
+          livingFamily: 2928,
+          note: 'Principale aeroporto internazionale (voli diretti Italia), lungomare vivibile tutto l\'anno e forte crescita immobiliare ad Aradippou.'
+        },
+        {
+          name: 'Paphos',
+          vibe: 'Ritmo Lento, Mare & Smart Work',
+          rentCenter: 1130,
+          rentOut: 790,
+          buySqm: 3890,
+          livingSingle: 813,
+          livingFamily: 2921,
+          note: 'Amatissima da remote worker e pensionati, secondo aeroporto internazionale (PFO) e grandi comunità internazionali.'
+        }
+      ];
+
+      const EXPAT_GUIDES = [
+        {
+          tag: 'Residenza UE',
+          title: 'Yellow Slip (MEU1) e AIRE',
+          desc: 'I cittadini italiani che restano oltre 90 giorni richiedono il certificato di registrazione MEU1 (Yellow Slip) presso l\'Ufficio Immigrazione locale e aggiornano l\'iscrizione AIRE tramite Fast It (Ambasciata di Nicosia).'
+        },
+        {
+          tag: 'Sanità Pubblica',
+          title: 'Come iscriversi al GESY (GHS)',
+          desc: 'Con MEU1 e contributi Social Insurance si accede al sistema sanitario nazionale GESY: medico di base gratuito, visite specialistiche a €6 e farmaci a ticket ridotto in tutta l\'isola.'
+        },
+        {
+          tag: 'Fiscalità',
+          title: 'Regime Non-Dom & Regola 60/183 gg',
+          desc: 'Residenza fiscale con 183 giorni (o 60 giorni rispettando i requisiti di impresa/lavoro e alloggio). Lo status Non-Dom offre esenzioni sui dividendi e interessi esteri; verificare sempre la propria posizione con un commercialista locale.'
+        },
+        {
+          tag: 'Guida & Auto',
+          title: 'Guida a sinistra & Patente Digitale',
+          desc: 'A Cipro si guida a sinistra. La patente italiana UE è valida fino a scadenza; chi converte in patente cipriota può ora attivarla anche su smartphone con l\'app Digital Citizen.'
+        },
+        {
+          tag: 'Banche & Pagamenti',
+          title: 'Conto locale, Euro e Utilità',
+          desc: 'Valuta ufficiale: Euro (€). Per affitti e bollette EAC (luce) o Cyta/Epic/Primetel (fibra gigabit) servono spesso IBAN UE/cipriota e contratto di locazione timbrato.'
+        },
+        {
+          tag: 'Voli & Collegamenti',
+          title: 'Collegamenti diretti Cipro–Italia',
+          desc: 'Gli aeroporti di Larnaca (LCA) e Paphos (PFO) offrono voli diretti tutto l\'anno verso Roma, Milano, Bergamo, Venezia e altri scali stagionali; autobus interurbani collegano tutte le città principali.'
+        }
+      ];
+
+      // --- STATE ---
+      let activeSection = 'prima-pagina';
+      let selectedCity = 'tutte';
+      let searchQuery = '';
+      let householdMode = 'single';
+      let currentArticleId = null;
+      let savedIds = loadJson(SAVED_KEY, []);
+      let communityTips = loadJson(TIPS_KEY, [
+        { title: 'Voli invernali Larnaca–Roma confermati', city: 'Larnaca', body: 'Operativi anche tra Natale e Capodanno con tariffe stabili prenotando con anticipo.' },
+        { title: 'Incontro italiani a Limassol Marina', city: 'Limassol', body: 'Aperitivo informale della community sabato 27 dicembre ore 18:00.' }
+      ]);
+
+      function loadJson(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) { return fallback; }
+      }
+      function saveJson(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+
+      const $ = (s) => document.querySelector(s);
+      const esc = (s) => String(s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+      function fmtEur(n) {
+        return '€' + Number(n).toLocaleString('it-IT');
+      }
+
+      function renderNav() {
+        $('#saved-count').textContent = String(savedIds.length);
+        $('#section-nav').innerHTML = SECTIONS.map(sec => {
+          const active = activeSection === sec.id;
+          const label = sec.id === 'salvati' ? `${sec.label} (${savedIds.length})` : sec.label;
+          return `
+            <button data-section="${sec.id}" type="button" class="pb-3 pt-1 px-2 text-xs sm:text-sm transition-colors ${active ? 'tab-active' : 'tab-idle'}">
+              ${esc(label)}
+            </button>
+          `;
+        }).join('');
+      }
+
+      function getFilteredArticles() {
+        const q = searchQuery.trim().toLowerCase();
+        return ARTICLES.filter(a => {
+          if (activeSection === 'salvati' && !savedIds.includes(a.id)) return false;
+          if (activeSection !== 'prima-pagina' && activeSection !== 'salvati' && a.category !== activeSection) return false;
+          if (selectedCity !== 'tutte' && a.city !== selectedCity) return false;
+          if (q) {
+            const hay = `${a.headline} ${a.summary} ${a.category} ${a.city} ${a.body.join(' ')}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      function editorialMapSvg() {
+        return `
+          <div class="rounded-xl bg-[var(--sidebar)] border border-[var(--border)] p-4 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+              <span class="font-semibold text-[var(--foreground)]">Mappa Economica · Cipro 2026</span>
+              <span>4 poli principali</span>
+            </div>
+            <svg viewBox="0 0 360 175" class="w-full h-auto" role="img" aria-label="Mappa stilizzata di Cipro con Nicosia, Limassol, Larnaca e Paphos">
+              <!-- Stylized Cyprus Island Silhouette -->
+              <path d="M46,118 C42,102 52,86 72,78 C95,70 122,68 152,65 C182,62 214,62 248,54 C278,46 312,32 332,20 C338,17 342,22 336,29 C322,44 300,58 278,72 C264,81 268,94 282,100 C292,105 288,116 274,118 C252,120 236,114 218,120 C196,127 174,144 148,148 C122,151 94,144 68,136 C54,132 49,126 46,118 Z"
+                fill="color-mix(in srgb, var(--primary) 12%, var(--card))"
+                stroke="var(--primary)" stroke-width="1.6" />
+              <!-- Subtle Troodos range contour -->
+              <path d="M98,108 Q126,95 152,109" fill="none" stroke="var(--muted-foreground)" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.55" />
+              <text x="111" y="119" font-size="12" fill="var(--muted-foreground)" opacity="0.8">Troodos</text>
+
+              <!-- Nicosia -->
+              <circle cx="182" cy="84" r="5" fill="var(--chart-1)" />
+              <text x="191" y="81" font-size="12" font-weight="600" fill="var(--foreground)">Nicosia</text>
+
+              <!-- Limassol -->
+              <circle cx="144" cy="138" r="5" fill="var(--chart-4)" />
+              <text x="153" y="143" font-size="12" font-weight="600" fill="var(--foreground)">Limassol</text>
+
+              <!-- Larnaca -->
+              <circle cx="222" cy="112" r="5" fill="var(--chart-2)" />
+              <text x="230" y="110" font-size="12" font-weight="600" fill="var(--foreground)">Larnaca</text>
+
+              <!-- Paphos -->
+              <circle cx="64" cy="126" r="5" fill="var(--chart-3)" />
+              <text x="48" y="152" font-size="12" font-weight="600" fill="var(--foreground)">Paphos</text>
+            </svg>
+            <div class="grid grid-cols-3 gap-2 pt-2 border-t border-[var(--card-border)] text-xs">
+              <div>
+                <div class="text-[var(--muted-foreground)]">PIL Q3</div>
+                <div class="font-mono font-semibold text-[var(--success)]">+3,1%</div>
+              </div>
+              <div>
+                <div class="text-[var(--muted-foreground)]">Surplus</div>
+                <div class="font-mono font-semibold">+2,9%</div>
+              </div>
+              <div>
+                <div class="text-[var(--muted-foreground)]">Debito</div>
+                <div class="font-mono font-semibold">46,3%</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderArticleCard(a, compact = false) {
+        const color = CAT_COLORS[a.category] || 'var(--primary)';
+        const saved = savedIds.includes(a.id);
+        return `
+          <article class="article-card rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 flex flex-col justify-between gap-3 cursor-pointer" data-open-article="${esc(a.id)}">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="pill-cat px-2 py-0.5 rounded font-semibold uppercase tracking-wide shrink-0" style="--cat-color:${color}">${esc(a.category)}</span>
+                  <span class="text-[var(--muted-foreground)] truncate">${esc(a.city)} · ${esc(a.date)}</span>
+                </div>
+                <button data-toggle-save="${esc(a.id)}" type="button" class="p-1 rounded hover:bg-[var(--sidebar)] text-[var(--muted-foreground)] hover:text-[var(--primary)] shrink-0" title="${saved ? 'Rimuovi dai salvati' : 'Salva articolo'}" aria-label="Salva articolo">
+                  <svg class="w-4 h-4 ${saved ? 'fill-current text-[var(--primary)]' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                </button>
+              </div>
+              <h3 class="card-headline font-editorial ${compact ? 'text-base sm:text-lg' : 'text-lg sm:text-xl'} font-bold leading-snug transition-colors">
+                ${esc(a.headline)}
+              </h3>
+              <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">
+                ${esc(a.summary)}
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)]">
+              <span>${esc(a.author)} · ${a.readMin} min</span>
+              <span class="text-[var(--link)] font-medium">Leggi articolo →</span>
+            </div>
+          </article>
+        `;
+      }
+
+      function renderEditorialGrid() {
+        const container = $('#editorial-grid');
+        const list = getFilteredArticles();
+        const isFiltering = activeSection !== 'prima-pagina' || selectedCity !== 'tutte' || searchQuery.trim() !== '';
+
+        const banner = $('#filter-banner');
+        if (isFiltering) {
+          banner.classList.remove('hidden');
+          const parts = [];
+          if (activeSection !== 'prima-pagina') parts.push(`Sezione: ${activeSection}`);
+          if (selectedCity !== 'tutte') parts.push(`Città: ${selectedCity}`);
+          if (searchQuery.trim()) parts.push(`Ricerca: "${searchQuery.trim()}"`);
+          $('#filter-banner-text').textContent = `${list.length} articol${list.length === 1 ? 'o' : 'i'} · ${parts.join(' · ')}`;
+        } else {
+          banner.classList.add('hidden');
+        }
+
+        if (list.length === 0) {
+          container.innerHTML = `
+            <div class="p-10 rounded-xl bg-[var(--card)] border border-[var(--border)] text-center space-y-2">
+              <div class="font-editorial text-lg font-bold">Nessun articolo trovato</div>
+              <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+                ${activeSection === 'salvati' ? 'Non hai ancora salvato articoli. Clicca l\'icona segnalibro su qualsiasi notizia per leggerla più tardi.' : 'Prova a cambiare città, sezione o parola chiave.'}
+              </p>
+            </div>
+          `;
+          return;
+        }
+
+        // Front-page broadsheet layout when unfiltered
+        if (!isFiltering) {
+          const lead = list[0];
+          const side = list.slice(1, 3);
+          const rest = list.slice(3);
+          const leadColor = CAT_COLORS[lead.category] || 'var(--primary)';
+          const leadSaved = savedIds.includes(lead.id);
+
+          container.innerHTML = `
+            <div class="space-y-6">
+              <!-- Broadsheet Top Row: Lead Story + Visual Map + Right Column -->
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                <!-- Lead Story (7 cols) -->
+                <article class="lg:col-span-7 article-card rounded-xl bg-[var(--card)] border border-[var(--border)] p-5 sm:p-6 flex flex-col justify-between gap-4 cursor-pointer" data-open-article="${esc(lead.id)}">
+                  <div class="space-y-3">
+                    <div class="flex items-center justify-between gap-2 text-xs">
+                      <div class="flex items-center gap-2">
+                        <span class="pill-cat px-2 py-0.5 rounded font-semibold uppercase tracking-wide" style="--cat-color:${leadColor}">${esc(lead.category)}</span>
+                        <span class="text-[var(--muted-foreground)]">Apertura · ${esc(lead.city)} · ${esc(lead.date)}</span>
+                      </div>
+                      <button data-toggle-save="${esc(lead.id)}" type="button" class="p-1 rounded hover:bg-[var(--sidebar)] text-[var(--muted-foreground)] hover:text-[var(--primary)]" title="Salva articolo">
+                        <svg class="w-4 h-4 ${leadSaved ? 'fill-current text-[var(--primary)]' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                      </button>
+                    </div>
+                    <h2 class="card-headline font-editorial text-2xl sm:text-3xl font-bold leading-tight transition-colors">
+                      ${esc(lead.headline)}
+                    </h2>
+                    <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+                      ${esc(lead.summary)}
+                    </p>
+                    ${editorialMapSvg()}
+                  </div>
+                  <div class="flex items-center justify-between pt-3 border-t border-[var(--card-border)] text-xs">
+                    <span class="text-[var(--muted-foreground)]">${esc(lead.author)} · ${lead.readMin} min di lettura</span>
+                    <span class="text-[var(--link)] font-semibold">Leggi l'approfondimento →</span>
+                  </div>
+                </article>
+
+                <!-- Spalla Stories (5 cols) -->
+                <div class="lg:col-span-5 flex flex-col gap-4">
+                  ${side.map(a => renderArticleCard(a, true)).join('')}
+                </div>
+              </div>
+
+              <!-- Secondary Stories Grid -->
+              <div class="space-y-3">
+                <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
+                  <h2 class="font-editorial text-lg font-bold">Dal resto dell'isola</h2>
+                  <span class="text-xs text-[var(--muted-foreground)]">Cronaca · Fisco · Eventi · Tech</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                  ${rest.map(a => renderArticleCard(a, true)).join('')}
+                </div>
+              </div>
+            </div>
+          `;
+        } else {
+          container.innerHTML = `
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              ${list.map(a => renderArticleCard(a, false)).join('')}
+            </div>
+          `;
+        }
+      }
+
+      function renderCityCards() {
+        const isFamily = householdMode === 'family';
+        $('#city-cards').innerHTML = CITIES.map(c => {
+          const living = isFamily ? c.livingFamily : c.livingSingle;
+          const rentEst = isFamily ? Math.round(c.rentCenter * 1.65) : c.rentCenter;
+          const total = living + rentEst;
+          return `
+            <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <h3 class="font-editorial text-lg font-bold">${esc(c.name)}</h3>
+                  <button data-pick-city="${esc(c.name)}" type="button" class="text-xs text-[var(--link)] hover:underline">Notizie →</button>
+                </div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">${esc(c.vibe)}</div>
+                <div class="mt-3 space-y-1.5 text-xs">
+                  <div class="flex justify-between">
+                    <span class="text-[var(--muted-foreground)]">${isFamily ? 'Affitto 3 locali (stima)' : 'Affitto 1 camera centro'}</span>
+                    <span class="font-mono font-semibold tabular-nums">${fmtEur(rentEst)}/mese</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-[var(--muted-foreground)]">Spese vita (escl. affitto)</span>
+                    <span class="font-mono tabular-nums">${fmtEur(living)}/mese</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-[var(--muted-foreground)]">Acquisto centro (medio)</span>
+                    <span class="font-mono tabular-nums">${fmtEur(c.buySqm)}/m²</span>
+                  </div>
+                  <div class="flex justify-between pt-1.5 border-t border-[var(--card-border)]">
+                    <span class="font-medium text-[var(--foreground)]">Budget totale stimato</span>
+                    <span class="font-mono font-bold text-[var(--primary)] tabular-nums">${fmtEur(total)}/mese</span>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${esc(c.note)}</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderGuides() {
+        $('#guide-cards').innerHTML = EXPAT_GUIDES.map(g => `
+          <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">${esc(g.tag)}</span>
+            <h3 class="font-editorial text-base font-bold">${esc(g.title)}</h3>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${esc(g.desc)}</p>
+          </div>
+        `).join('');
+      }
+
+      function renderCommunityTips() {
+        $('#community-tips-list').innerHTML = communityTips.slice(0, 3).map(t => `
+          <div class="p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-[var(--foreground)] truncate">${esc(t.title)}</span>
+              <span class="text-[var(--muted-foreground)] shrink-0">${esc(t.city)}</span>
+            </div>
+            <p class="text-[var(--muted-foreground)] mt-0.5 leading-snug">${esc(t.body)}</p>
+          </div>
+        `).join('');
+      }
+
+      function openArticle(id) {
+        const a = ARTICLES.find(x => x.id === id);
+        if (!a) return;
+        currentArticleId = id;
+        const color = CAT_COLORS[a.category] || 'var(--primary)';
+        const saved = savedIds.includes(a.id);
+
+        const catEl = $('#reader-cat');
+        catEl.textContent = a.category;
+        catEl.className = 'pill-cat px-2 py-0.5 rounded text-xs font-semibold uppercase tracking-wide';
+        catEl.style.setProperty('--cat-color', color);
+
+        $('#reader-city').textContent = `${a.city} · ${a.date} · ${a.readMin} min`;
+        $('#btn-reader-save').textContent = saved ? 'Salvato ✓' : 'Salva';
+        $('#btn-reader-share').textContent = 'Copia sintesi';
+
+        const related = ARTICLES.filter(x => x.id !== a.id && (x.category === a.category || x.city === a.city)).slice(0, 2);
+
+        $('#reader-body').innerHTML = `
+          <div class="space-y-3">
+            <h2 id="reader-headline" class="font-editorial text-2xl sm:text-3xl font-bold leading-tight">${esc(a.headline)}</h2>
+            <p class="text-sm sm:text-base text-[var(--muted-foreground)] leading-relaxed">${esc(a.summary)}</p>
+            <div class="text-xs text-[var(--muted-foreground)] pb-3 border-b border-[var(--border)]">
+              Di <strong class="text-[var(--foreground)]">${esc(a.author)}</strong>${a.sourceName ? ` · Fonte: ${esc(a.sourceName)}` : " · Corriere di Cipro"}${a.sourceUrl ? ` · <a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline font-medium">Apri fonte originale ↗</a>` : ""}
+            </div>
+          </div>
+
+          <!-- Practical box for Italians in Cyprus -->
+          <div class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-1">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Cosa cambia per gli italiani a Cipro</div>
+            <p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]">${esc(a.takeaway)}</p>
+          </div>
+
+          <div class="reader-prose text-sm sm:text-base text-[var(--foreground)]/95">
+            ${a.body.map(p => `<p>${esc(p)}</p>`).join('')}
+          </div>
+
+          ${related.length ? `
+            <div class="pt-4 border-t border-[var(--border)] space-y-2.5">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Leggi anche</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                ${related.map(r => `
+                  <button data-open-article="${esc(r.id)}" type="button" class="text-left p-3 rounded-lg bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors space-y-1">
+                    <div class="text-xs text-[var(--muted-foreground)]">${esc(r.category)} · ${esc(r.city)}</div>
+                    <div class="font-editorial text-sm font-bold leading-snug">${esc(r.headline)}</div>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        `;
+
+        $('#modal-article').classList.remove('hidden');
+        $('#reader-body').scrollTop = 0;
+      }
+
+      function toggleSave(id) {
+        if (savedIds.includes(id)) savedIds = savedIds.filter(x => x !== id);
+        else savedIds.push(id);
+        saveJson(SAVED_KEY, savedIds);
+        renderNav();
+        renderEditorialGrid();
+        if (currentArticleId === id) {
+          $('#btn-reader-save').textContent = savedIds.includes(id) ? 'Salvato ✓' : 'Salva';
+        }
+      }
+
+      // --- EVENTS ---
+      document.addEventListener('click', (e) => {
+        const saveBtn = e.target.closest('[data-toggle-save]');
+        if (saveBtn) {
+          e.stopPropagation();
+          toggleSave(saveBtn.getAttribute('data-toggle-save'));
+          return;
+        }
+        const artBtn = e.target.closest('[data-open-article]');
+        if (artBtn) {
+          openArticle(artBtn.getAttribute('data-open-article'));
+          return;
+        }
+        const secBtn = e.target.closest('[data-section]');
+        if (secBtn) {
+          activeSection = secBtn.getAttribute('data-section');
+          renderNav();
+          renderEditorialGrid();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        const cityPick = e.target.closest('[data-pick-city]');
+        if (cityPick) {
+          selectedCity = cityPick.getAttribute('data-pick-city');
+          $('#select-city').value = selectedCity;
+          activeSection = 'prima-pagina';
+          renderNav();
+          renderEditorialGrid();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        const hhBtn = e.target.closest('[data-household]');
+        if (hhBtn) {
+          householdMode = hhBtn.getAttribute('data-household');
+          document.querySelectorAll('[data-household]').forEach(b => {
+            const act = b.getAttribute('data-household') === householdMode;
+            b.className = act
+              ? 'px-3 py-1 rounded-md font-medium bg-[var(--primary)] text-[var(--primary-foreground)] transition-colors'
+              : 'px-3 py-1 rounded-md font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors';
+          });
+          renderCityCards();
+          return;
+        }
+      });
+
+      $('#select-city').addEventListener('change', (e) => {
+        selectedCity = e.target.value;
+        renderEditorialGrid();
+      });
+
+      $('#input-search').addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderEditorialGrid();
+      });
+
+      $('#btn-reset-filters').addEventListener('click', () => {
+        activeSection = 'prima-pagina';
+        selectedCity = 'tutte';
+        searchQuery = '';
+        $('#select-city').value = 'tutte';
+        $('#input-search').value = '';
+        renderNav();
+        renderEditorialGrid();
+      });
+
+      $('#btn-view-saved').addEventListener('click', () => {
+        activeSection = 'salvati';
+        renderNav();
+        renderEditorialGrid();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      $('#btn-reader-save').addEventListener('click', () => {
+        if (currentArticleId) toggleSave(currentArticleId);
+      });
+
+      $('#btn-reader-share').addEventListener('click', () => {
+        const a = ARTICLES.find(x => x.id === currentArticleId);
+        if (!a) return;
+        const snippet = `${a.headline} — ${a.summary} (Corriere di Cipro · ${a.date})`;
+        navigator.clipboard?.writeText(snippet).catch(() => {});
+        $('#btn-reader-share').textContent = 'Copiato ✓';
+        setTimeout(() => { $('#btn-reader-share').textContent = 'Copia sintesi'; }, 2000);
+      });
+
+      $('#btn-close-article').addEventListener('click', () => $('#modal-article').classList.add('hidden'));
+      $('#modal-article').addEventListener('click', (e) => {
+        if (e.target === $('#modal-article')) $('#modal-article').classList.add('hidden');
+      });
+
+      $('#btn-open-guide').addEventListener('click', () => $('#modal-contacts').classList.remove('hidden'));
+      $('#btn-close-contacts').addEventListener('click', () => $('#modal-contacts').classList.add('hidden'));
+      $('#modal-contacts').addEventListener('click', (e) => {
+        if (e.target === $('#modal-contacts')) $('#modal-contacts').classList.add('hidden');
+      });
+
+      $('#form-newsletter').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = $('#input-email').value.trim();
+        const city = $('#select-nl-city').value;
+        const fb = $('#nl-feedback');
+        fb.textContent = `Iscrizione confermata per ${email} (${city}). Riceverai «Cipro in 5 minuti» ogni mattina alle 08:00.`;
+        fb.classList.remove('hidden');
+        e.target.reset();
+      });
+
+      $('#form-tip').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = $('#tip-title').value.trim();
+        const city = $('#tip-city').value;
+        const body = $('#tip-body').value.trim();
+        if (!title || !body) return;
+        communityTips.unshift({ title, city, body });
+        communityTips = communityTips.slice(0, 6);
+        saveJson(TIPS_KEY, communityTips);
+        renderCommunityTips();
+        e.target.reset();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          $('#modal-article').classList.add('hidden');
+          $('#modal-contacts').classList.add('hidden');
+        }
+      });
+
+
+      function renderBreakingBar() {
+        const bar = $('#breaking-bar');
+        if (!bar) return;
+        const top3 = ARTICLES.slice(0, 3);
+        bar.innerHTML = '<span class="px-2 py-0.5 rounded font-semibold uppercase tracking-wider bg-[var(--error)] text-white shrink-0">Ultim\'ora</span>' +
+          top3.map((a, idx) =>
+            (idx > 0 ? '<span class="text-[var(--muted-foreground)]">•</span>' : '') +
+            `<button data-open-article="${esc(a.id)}" type="button" class="text-[var(--foreground)] hover:text-[var(--link)] hover:underline transition-colors">${esc(a.headline)}</button>`
+          ).join('');
+      }
+
+      async function loadLiveNewsFeed() {
+        try {
+          const res = await fetch('./data/news.json?v=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+          if (!res.ok) return;
+          const payload = await res.json();
+          if (payload && Array.isArray(payload.articles) && payload.articles.length > 0) {
+            ARTICLES = payload.articles;
+            if (payload.editionDate && $('#edition-date')) {
+              $('#edition-date').textContent = payload.editionDate;
+            }
+            if (payload.updatedAt && $('#edition-updated')) {
+              const dt = new Date(payload.updatedAt);
+              const hhmm = dt.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Nicosia' });
+              const dstr = dt.toLocaleDateString('it-IT', { day: '2-digit', month: 'short', timeZone: 'Asia/Nicosia' });
+              $('#edition-updated').textContent = `Aggiornato automaticamente: ${dstr} ${hhmm} EET`;
+            }
+            renderNav();
+            renderBreakingBar();
+            renderEditorialGrid();
+          }
+        } catch (err) {
+          // Offline / file:// fallback: keeps bundled articles seamlessly
+        }
+      }
+
+      // Theme toggle (Light/Dark)
+      (function initTheme() {
+        const KEY = 'corriere_cipro_theme';
+        const saved = localStorage.getItem(KEY);
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const apply = (dark) => {
+          document.documentElement.classList.toggle('dark', dark);
+          const b = $('#btn-toggle-theme');
+          if (b) b.textContent = dark ? 'Chiaro' : 'Scuro';
+        };
+        apply(saved ? saved === 'dark' : prefersDark);
+        const btn = $('#btn-toggle-theme');
+        if (btn) {
+          btn.addEventListener('click', () => {
+            const next = !document.documentElement.classList.contains('dark');
+            localStorage.setItem(KEY, next ? 'dark' : 'light');
+            apply(next);
+          });
+        }
+      })();
+
+      // Init
+      renderNav();
+      renderBreakingBar();
+      renderEditorialGrid();
+      renderCityCards();
+      renderGuides();
+      renderCommunityTips();
+      loadLiveNewsFeed();
+
+    })();
+  </script>
+</body>
+</html>

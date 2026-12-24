@@ -1,0 +1,151 @@
+{
+  "updatedAt": "2026-12-24T06:00:00.000Z",
+  "editionDate": "Giovedì 24 Dicembre 2026",
+  "translationMode": "Redazione iniziale (auto-aggiornamento attivo ogni giorno alle 08:00 EET)",
+  "sources": ["Cyprus Mail", "Philenews", "Financial Mirror", "Commissione UE", "Banca Centrale di Cipro"],
+  "articles": [
+    {
+      "id": "pil-2026-bollette",
+      "lead": true,
+      "category": "Economia",
+      "city": "Nicosia",
+      "date": "23 Dicembre 2026",
+      "readMin": 4,
+      "author": "Redazione Economia",
+      "sourceName": "Philenews / Banca Centrale di Cipro",
+      "sourceUrl": "https://en.philenews.com/insider/central-bank-cyprus-risks-growth-inflation-2027-2029/",
+      "headline": "Cipro corre ancora (+3,4% nel 2026), ma la Banca Centrale avverte: rischio rincari luce e carburanti in primavera",
+      "summary": "PIL confermato al +3,1% nel terzo trimestre, debito pubblico sceso al 46,3% e disoccupazione al minimo storico del 3,8%. Restano sotto osservazione i costi energetici con la scadenza delle agevolazioni IVA a marzo 2027.",
+      "takeaway": "Per famiglie e professionisti italiani residenti sull'isola il mercato del lavoro resta solido e i conti pubblici sono tra i più sani d'Europa, ma conviene pianificare un possibile aumento di bollette elettriche e benzina da fine marzo 2027 se il governo non prorogherà gli sconti.",
+      "body": [
+        "L'economia cipriota chiude il 2026 confermandosi tra le più dinamiche dell'Eurozona. Secondo i dati consolidati del terzo trimestre e le stime autunnali della Commissione Europea, il PIL cresce del 3,1% su base annua nel Q3 (con una proiezione per l'intero 2026 al +3,4%), trainato dai consumi interni, dal settore delle costruzioni e soprattutto dall'export di servizi ICT, tecnologia e finanza.",
+        "Ancora più rilevante il fronte dei conti pubblici: dopo essere sceso sotto la soglia del 60% già nel 2025, il rapporto debito/PIL è atteso al 46,3% a fine 2026, accompagnato da un avanzo di bilancio del 2,9% nonostante il peso della riforma fiscale e delle misure di sostegno energetico.",
+        "Tuttavia, nel rapporto pubblicato il 23 dicembre, la Banca Centrale di Cipro invita alla prudenza sul fronte prezzi. L'inflazione 2026 è salita attorno al 3,9% sotto la spinta dei costi energetici e delle tensioni geopolitiche nel Medio Oriente.",
+        "Il nodo pratico per chi vive sull'isola riguarda la primavera 2027: salvo nuove proroghe parlamentari, a fine marzo 2027 scadranno sia l'IVA ridotta sull'elettricità sia le accise ribassate sui carburanti (a fine aprile per il gasolio da riscaldamento)."
+      ]
+    },
+    {
+      "id": "patente-digitale-expat",
+      "category": "Fisco & Burocrazia",
+      "city": "Nicosia",
+      "date": "23 Dicembre 2026",
+      "readMin": 3,
+      "author": "Sportello Expats",
+      "sourceName": "Philenews / Gov.cy",
+      "sourceUrl": "https://en.philenews.com/",
+      "headline": "Patente di guida digitale su «Digital Citizen»: accesso esteso anche ai residenti stranieri permanenti",
+      "summary": "Il Vice Ministero per la Ricerca e l'Innovazione sblocca il formato digitale della patente cipriota sull'app ufficiale governativa per i cittadini esteri con residenza sull'isola.",
+      "takeaway": "Se hai già convertito la patente italiana in patente cipriota e possiedi un profilo verificato su CY Login, ora puoi caricarla sullo smartphone tramite l'app Digital Citizen ed esibirla nei controlli su territorio cipriota.",
+      "body": [
+        "Una novità molto attesa dalla comunità italiana e internazionale residente a Cipro: il Vice Ministero della Ricerca, Innovazione e Politica Digitale ha annunciato l'estensione della patente di guida digitale tramite l'app governativa Digital Citizen anche ai cittadini stranieri residenti permanenti.",
+        "Con l'aggiornamento di dicembre, chi possiede una patente cipriota valida e un account CY Login verificato può attivare la versione digitale direttamente dal proprio telefono, insieme al certificato MOT e alla tassa di circolazione.",
+        "La versione digitale ha piena validità all'interno della Repubblica di Cipro, mentre per guidare all'estero (incluso il rientro in Italia) resta obbligatorio portare con sé il documento fisico."
+      ]
+    },
+    {
+      "id": "immobiliare-terreni-2026",
+      "category": "Immobiliare",
+      "city": "Limassol",
+      "date": "19 Dicembre 2026",
+      "readMin": 4,
+      "author": "Marco Ferri",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/18/cyprus-business-now-inflation-tourism-shipping-housing-innovation-ai",
+      "headline": "Immobiliare e affitti a Cipro: €686 milioni in compravendite terreni, Limassol la più cara ma Larnaca accelera",
+      "summary": "Analisi Landbank Analytics sui primi nove mesi del 2026: Nicosia guida per volume di transazioni, Limassol per valore totale, mentre Aradippou e l'area di Larnaca diventano la prima alternativa per chi cerca prezzi sostenibili.",
+      "takeaway": "Un bilocale in centro a Limassol viaggia attorno a €1.488/mese (€4.950/m² in acquisto), contro i ~€703/mese di Nicosia e ~€1.130/mese di Paphos. Per chi lavora da remoto, Larnaca e Paphos offrono oggi il miglior equilibrio tra mare, voli diretti e costo della vita.",
+      "body": [
+        "Il mercato immobiliare cipriota continua a correre a due velocità. Secondo i dati diffusi da Landbank Analytics, nei primi nove mesi del 2026 le rivendite di lotti e terreni hanno raggiunto quota €686,6 milioni: Nicosia è prima per numero di atti conclusi, mentre Limassol concentra il valore economico più elevato dell'intera isola.",
+        "A sorprendere è la crescita di Aradippou, alle porte di Larnaca, diventata il singolo comune più vivace per numero di compravendite, complice il caro-affitti di Limassol.",
+        "A Nicosia il canone medio in centro si aggira intorno ai €703/mese con prezzi d'acquisto attorno ai €2.760/m², mentre Paphos e Larnaca restano le mete predilette da smart worker e pensionati italiani."
+      ]
+    },
+    {
+      "id": "vasiliko-energia-2029",
+      "category": "Cronaca",
+      "city": "Limassol",
+      "date": "23 Dicembre 2026",
+      "readMin": 3,
+      "author": "Elena Conti",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/",
+      "headline": "Energia, il governo conferma il terminale gas di Vasiliko entro il 2029 nonostante l'allarme picchi da 300MW",
+      "summary": "Il Ministro dell'Energia Michael Damianos ribadisce la tabella di marcia per l'infrastruttura strategica destinata ad abbattere il costo della corrente elettrica sull'isola.",
+      "takeaway": "Fino all'entrata in funzione del gas naturale, i mesi estivi di picco restano sensibili al carico dei condizionatori: per chi acquista o ristruttura casa, i bandi sul fotovoltaico domestico restano un investimento ad altissimo ritorno.",
+      "body": [
+        "Il Ministro dell'Energia Michael Damianos ha ribadito il 23 dicembre che il completamento del terminale di rigassificazione di Vasiliko resta fissato entro la fine del 2029, nonostante i richiami tecnici sul rischio di uno squilibrio fino a 300MW nei picchi estivi di domanda.",
+        "L'arrivo del gas naturale e l'espansione del fotovoltaico con sistemi di accumulo rappresentano la chiave per ridurre strutturalmente le bollette elettriche di famiglie e imprese cipriote.",
+        "Nel frattempo, i gestori locali accelerano l'installazione di smart meter tra Nicosia, Limassol, Larnaca e Paphos."
+      ]
+    },
+    {
+      "id": "ue-trasparenza-salariale",
+      "category": "Economia",
+      "city": "Nicosia",
+      "date": "18 Dicembre 2026",
+      "readMin": 3,
+      "author": "Redazione Economia",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/18/cyprus-business-now-inflation-tourism-shipping-housing-innovation-ai",
+      "headline": "Stipendi e lavoro: procedura d'infrazione UE contro Cipro sui ritardi nella trasparenza salariale",
+      "summary": "Bruxelles richiama Nicosia per il mancato recepimento nazionale della direttiva europea sulla trasparenza delle retribuzioni. Cresce intanto l'attesa per il pieno effetto del COLA nel 2027.",
+      "takeaway": "La direttiva obbligherà presto le aziende cipriote (inclusi i grandi hub tech e FinTech di Limassol) a indicare le fasce retributive già negli annunci di lavoro.",
+      "body": [
+        "La Commissione Europea ha aperto una procedura d'infrazione nei confronti di Cipro per il mancato recepimento tempestivo delle norme comunitarie sulla trasparenza salariale.",
+        "Per i numerosi professionisti italiani impiegati nelle aziende IT, finanziarie e marittime dell'isola, l'arrivo della normativa significherà maggiore chiarezza già in fase di colloquio, con l'obbligo di dichiarare il range salariale.",
+        "Sul fronte redditi, le previsioni europee segnalano una crescita più sostenuta dei salari reali nel 2027 grazie alla piena entrata a regime del COLA."
+      ]
+    },
+    {
+      "id": "cysec-mica-crypto",
+      "category": "Fisco & Burocrazia",
+      "city": "Limassol",
+      "date": "19 Dicembre 2026",
+      "readMin": 3,
+      "author": "Redazione Economia",
+      "sourceName": "CySEC / Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/19/cyprus-business-now-cbc-governor-economy-gaming-boc-national-bank-lidl",
+      "headline": "Avviso CySEC agli investitori crypto a Cipro: «Controllate che le piattaforme abbiano licenza europea MiCA»",
+      "summary": "L'autorità di vigilanza finanziaria cipriota rilancia l'allerta ESMA: chi usa exchange non autorizzati rischia difficoltà nel recupero dei fondi.",
+      "takeaway": "Prima di depositare fondi su piattaforme crypto è essenziale controllare il registro pubblico CySEC / ESMA per assicurarsi che il fornitore sia autorizzato MiCA.",
+      "body": [
+        "La Cyprus Securities and Exchange Commission (CySEC) ha diffuso un richiamo formale, in linea con l'avvertimento ESMA, rivolto a tutti i risparmiatori residenti sull'isola che operano in cripto-attività.",
+        "Con la piena entrata in vigore del regolamento europeo MiCA, operare tramite piattaforme prive di autorizzazione comunitaria espone gli utenti all'assenza delle tutele di legge e a possibili blocchi nel recupero dei capitali."
+      ]
+    },
+    {
+      "id": "natale-eventi-dicembre",
+      "category": "Vita & Eventi",
+      "city": "Larnaca",
+      "date": "22 Dicembre 2026",
+      "readMin": 2,
+      "author": "Chiara Moretti",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/22/a-modern-cinderella-musical-comedy-brings-christmas-magic",
+      "headline": "Natale 2026 a Cipro: dai mercatini di Piazza Zouhouri al teatro di Santo Stefano tra Nicosia e Larnaca",
+      "summary": "Clima mite sul mare e atmosfera natalizia nei villaggi dei monti Troodos: gli appuntamenti culturali e per famiglie durante le festività di fine dicembre.",
+      "takeaway": "Ideale per le vacanze in famiglia: mare e passeggiate a 17°C a Larnaca e Limassol al mattino, villaggi natalizi nei monti Troodos o spettacoli teatrali la sera del 26 dicembre.",
+      "body": [
+        "Il Natale a Cipro conserva il contrasto tra passeggiate sul lungomare di Finikoudes o Limassol Marina con 16–17 gradi a mezzogiorno e i villaggi natalizi dei monti Troodos a meno di un'ora d'auto.",
+        "Il 26 dicembre torna in scena il musical familiare «Cinderella» al Satiriko Theatre di Nicosia, con ulteriori repliche al teatro municipale G. Lykourgos di Larnaca."
+      ]
+    },
+    {
+      "id": "ecosistema-tech-doers",
+      "category": "Economia",
+      "city": "Limassol",
+      "date": "23 Dicembre 2026",
+      "readMin": 3,
+      "author": "Marco Ferri",
+      "sourceName": "Commissione UE / Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/23/the-doers-company-a-different-kind-of-cyprus-export",
+      "headline": "Startup e tech a Cipro: connettività gigabit ai vertici UE, ma la sfida del 2027 è l'adozione dell'AI nelle PMI",
+      "summary": "Il Digital Decade Report 2026 promuove la fibra e l'ecosistema startup cipriota (trainato da eventi come il Doers Summit di Limassol), ma segnala grandi spazi di crescita sull'AI aziendale.",
+      "takeaway": "Per sviluppatori, designer e consulenti AI italiani a Cipro, la bassa adozione di AI tra le PMI locali rappresenta una delle migliori opportunità del 2027.",
+      "body": [
+        "Secondo il Digital Decade Country Report 2026 della Commissione Europea, Cipro vanta una delle coperture in fibra gigabit più diffuse del continente e un ecosistema startup sempre più internazionale.",
+        "La roadmap digitale nazionale mette sul piatto quasi €1 miliardo (2,96% del PIL) in misure di digitalizzazione: un segnale diretto per freelance e startup tech tra Limassol, Nicosia e Paphos."
+      ]
+    }
+  ]
+}
