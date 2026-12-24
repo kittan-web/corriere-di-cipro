@@ -84,16 +84,22 @@ function detectCategory(text) {
   if (/(property|housing|rent|real estate|land|building|apartment|mortgage|plot)/.test(t)) {
     return 'Immobiliare';
   }
-  if (/(tax|non-dom|gesy|ghs|visa|permit|yellow slip|cysec|mica|regulation|ministry|digital citizen|driving licence|passport|pension|social insurance)/.test(t)) {
+  if (/(tax|non-dom|gesy|ghs|visa|permit|yellow slip|cysec|mica|regulation|ministry|digital citizen|driving licence|passport|pension|social insurance|halloumi|pdo|parliament|law)/.test(t)) {
     return 'Fisco & Burocrazia';
   }
-  if (/(economy|gdp|inflation|bank|budget|surplus|debt|trade|export|investment|tourism|salary|wage|business|market|startup|tech|shipping|energy|electricity|fuel|ecb)/.test(t)) {
+  if (/(economy|gdp|inflation|bank|budget|surplus|debt|trade|export|investment|tourism|salary|wage|business|market|startup|tech|shipping|energy|electricity|fuel|ecb|airline|flight)/.test(t)) {
     return 'Economia';
   }
-  if (/(festival|christmas|concert|theatre|theater|culture|event|food|wine|art|museum|weekend|beach|holiday|flight|airline)/.test(t)) {
+  if (!/(war|ceasefire|attack|killed|missile|trial|prison|police|arrest|court)/.test(t) &&
+      /(festival|christmas|concert|theatre|theater|culture|event|food|wine|art|museum|weekend|beach|music|exhibition)/.test(t)) {
     return 'Vita & Eventi';
   }
   return 'Cronaca';
+}
+
+function isCyprusFocused(item) {
+  const t = `${item.title} ${item.summary} ${item.link}`.toLowerCase();
+  return /(cyprus|cypriot|nicosia|lefkosia|limassol|lemesos|larnaca|larnaka|paphos|pafos|famagusta|troodos|ayia napa|protaras|paralimni|aradippou|vasiliko|halloumi|gesy|cysec|christodoulides|erhurman|akrotiri|dhekelia|buffer zone|north)/.test(t);
 }
 
 function formatItalianDate(ts) {
@@ -156,8 +162,13 @@ async function fetchAllFeeds() {
     }
   }
 
-  // Sort newest first & deduplicate similar headlines
-  all.sort((a, b) => b.ts - a.ts);
+  // Prioritize Cyprus-local stories first, then newest first, and deduplicate
+  all.sort((a, b) => {
+    const ca = isCyprusFocused(a) ? 1 : 0;
+    const cb = isCyprusFocused(b) ? 1 : 0;
+    if (cb !== ca) return cb - ca;
+    return b.ts - a.ts;
+  });
   const seen = new Set();
   const unique = [];
   for (const item of all) {
