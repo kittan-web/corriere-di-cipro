@@ -1,189 +1,188 @@
 {
-  "updatedAt": "2026-12-25T13:03:38.019Z",
-  "editionDate": "Venerdì 25 dicembre 2026",
+  "updatedAt": "2026-12-26T12:26:56.716Z",
+  "editionDate": "Sabato 26 dicembre 2026",
   "translationMode": "Traduzione automatica giornaliera (RSS)",
   "sources": [
-    "Cyprus Mail",
-    "Philenews"
+    "Cyprus Mail"
   ],
   "articles": [
     {
-      "id": "l-esercito-sudanese-afferma-che-rsf-ha-att-1",
+      "id": "due-minorenni-arrestati-per-presunta-aggre-1",
       "lead": true,
       "category": "Cronaca",
-      "city": "Nicosia",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Cyprus Mail",
-      "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues",
-      "headline": "L'esercito sudanese afferma che RSF ha attraversato il confine con l'Etiopia e i combattimenti continuano",
-      "summary": "Venerdì le forze armate del Sudan hanno dichiarato che stavano combattendo combattenti delle forze paramilitari di supporto rapido che avevano attraversato il confine dall’Etiopia. Il governo sudanese a guida militare avverte da settimane che le RSF stanno ammassando forze sul lato etiope del confine nel tentativo di aprire un nuovo fronte nel […]",
-      "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
-      "body": [
-        "Venerdì le forze armate del Sudan hanno dichiarato che stavano combattendo combattenti delle forze paramilitari di supporto rapido che avevano attraversato il confine dall’Etiopia. Il governo sudanese a guida militare avverte da settimane che le RSF stanno ammassando forze sul lato etiope del confine nel tentativo di aprire un nuovo fronte nel […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "una-serata-fuori-a-limassol-un-pollo-banan-2",
-      "lead": false,
-      "category": "Economia",
       "city": "Limassol",
-      "date": "25 Dicembre 2026",
+      "date": "26 Dicembre 2026",
       "readMin": 2,
       "author": "Rassegna Stampa · via Cyprus Mail",
       "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/a-night-out-in-limassol-a-dancing-chicken-and-the-peculiar-future-of-music",
-      "headline": "Una serata fuori a Limassol, un pollo-banana danzante e il peculiare futuro della musica",
-      "summary": "La musica basata sull'intelligenza artificiale è ovunque, e ascoltarla ora sembra giornalismo investigativo A luglio, quando HUGEL ha fatto il suo debutto a Cipro all'Etko di Limassol, l'intelligenza artificiale (AI) era l'ultima cosa che avevo in mente. Era sabato sera. Ero andato a ballare. Una delle cose che preferisco dell'house e della techno […]",
-      "takeaway": "Aggiornamento economico rilevante per chi lavora o investe a Cipro (Limassol): consulta l'articolo originale per tutti i dettagli e i dati completi.",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/two-minors-remanded-over-alleged-indecent-assault-on-15-year-old",
+      "headline": "Due minorenni arrestati per presunta aggressione al pudore nei confronti di una quindicenne",
+      "summary": "Due minorenni sono stati trattenuti in custodia per tre giorni sabato in relazione a un incidente avvenuto nel porto turistico di Limassol alla vigilia di Natale, che, secondo quanto riferito, coinvolgeva l'aggressione al pudore di una ragazza di 15 anni. Un portavoce della polizia ha detto che i due sospettati, arrestati il ​​giorno di Natale, sono comparsi sabato davanti al tribunale distrettuale di Limassol, con il procedimento […]",
+      "takeaway": "Notizia di cronaca locale da Limassol riportata dalle testate cipriote nella rassegna quotidiana.",
       "body": [
-        "La musica basata sull'intelligenza artificiale è ovunque, e ascoltarla ora sembra giornalismo investigativo A luglio, quando HUGEL ha fatto il suo debutto a Cipro all'Etko di Limassol, l'intelligenza artificiale (AI) era l'ultima cosa che avevo in mente. Era sabato sera. Ero andato a ballare. Una delle cose che preferisco dell'house e della techno […]",
+        "Due minorenni sono stati trattenuti in custodia per tre giorni sabato in relazione a un incidente avvenuto nel porto turistico di Limassol alla vigilia di Natale, che, secondo quanto riferito, coinvolgeva l'aggressione al pudore di una ragazza di 15 anni. Un portavoce della polizia ha detto che i due sospettati, arrestati il ​​giorno di Natale, sono comparsi sabato davanti al tribunale distrettuale di Limassol, con il procedimento […]",
         "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
       ]
     },
     {
-      "id": "muore-il-velocista-sudafricano-munyai-all--3",
+      "id": "spezzatino-di-pollo-riccamente-speziato-e--2",
+      "lead": false,
+      "category": "Immobiliare",
+      "city": "Nicosia",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/richly-spiced-chicken-stew-deeply-tied-to-cultural-identity",
+      "headline": "Spezzatino di pollo riccamente speziato e profondamente legato all'identità culturale",
+      "summary": "Il Doro Wat – lo stufato di pollo riccamente speziato dell’Etiopia – è uno dei piatti più importanti della cucina etiope, profondamente legato sia all’identità culturale che alla tradizione religiosa. Le sue origini affondano nella lunga storia culinaria degli altopiani etiopi, dove stufati a cottura lenta conosciuti come wat vengono preparati da secoli come parte di […]",
+      "takeaway": "Novità dal mercato immobiliare cipriota con focus su Nicosia: utile per chi sta valutando affitto o acquisto casa sull'isola.",
+      "body": [
+        "Il Doro Wat – lo stufato di pollo riccamente speziato dell’Etiopia – è uno dei piatti più importanti della cucina etiope, profondamente legato sia all’identità culturale che alla tradizione religiosa. Le sue origini affondano nella lunga storia culinaria degli altopiani etiopi, dove stufati a cottura lenta conosciuti come wat vengono preparati da secoli come parte di […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "traffico-intenso-a-lefkara-mentre-il-villa-3",
       "lead": false,
       "category": "Cronaca",
       "city": "Nicosia",
-      "date": "25 Dicembre 2026",
+      "date": "26 Dicembre 2026",
       "readMin": 2,
       "author": "Rassegna Stampa · via Cyprus Mail",
       "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/south-african-sprinter-munyai-dies-aged-28",
-      "headline": "Muore il velocista sudafricano Munyai all'età di 28 anni",
-      "summary": "Clarence Munyai, detentore del record nazionale dei 200 metri del Sud Africa, è morto all’età di 28 anni, ha detto venerdì la sua famiglia. Munyai ha stabilito il record nel 2018, facendo segnare 19,69 secondi a Pretoria, e ha vinto la medaglia di bronzo nei 200 metri ai Campionati africani del 2022 a Mauritius. “Clarence era un figlio, un fratello e un membro della famiglia molto amato, […]",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/heavy-traffic-in-lefkara-as-christmas-village-draws-crowds",
+      "headline": "Traffico intenso a Lefkara mentre il villaggio di Natale attira folle",
+      "summary": "La polizia ha invitato gli automobilisti a prestare particolare attenzione sabato a Lefkara poiché un gran numero di visitatori si è riversato nelle festività natalizie del villaggio, causando congestione del traffico e lasciando i parcheggi pieni. In un annuncio diffuso intorno alle 13:50, la polizia ha detto che i parcheggi a Lefkara avevano raggiunto la capacità a causa dell'afflusso di visitatori per la festa di Natale […]",
       "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
       "body": [
-        "Clarence Munyai, detentore del record nazionale dei 200 metri del Sud Africa, è morto all’età di 28 anni, ha detto venerdì la sua famiglia. Munyai ha stabilito il record nel 2018, facendo segnare 19,69 secondi a Pretoria, e ha vinto la medaglia di bronzo nei 200 metri ai Campionati africani del 2022 a Mauritius. “Clarence era un figlio, un fratello e un membro della famiglia molto amato, […]",
+        "La polizia ha invitato gli automobilisti a prestare particolare attenzione sabato a Lefkara poiché un gran numero di visitatori si è riversato nelle festività natalizie del villaggio, causando congestione del traffico e lasciando i parcheggi pieni. In un annuncio diffuso intorno alle 13:50, la polizia ha detto che i parcheggi a Lefkara avevano raggiunto la capacità a causa dell'afflusso di visitatori per la festa di Natale […]",
         "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
       ]
     },
     {
-      "id": "russia-e-ucraina-si-scambiano-le-accuse-su-4",
+      "id": "il-pakistan-interrompe-le-operazioni-di-al-4",
       "lead": false,
       "category": "Cronaca",
       "city": "Nicosia",
-      "date": "25 Dicembre 2026",
+      "date": "26 Dicembre 2026",
       "readMin": 2,
       "author": "Rassegna Stampa · via Cyprus Mail",
       "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/russia-and-ukraine-swap-accusations-over-christmas-ceasefire",
-      "headline": "Russia e Ucraina si scambiano le accuse sul cessate il fuoco di Natale",
-      "summary": "Russia e Ucraina si sono accusate a vicenda di molteplici violazioni della prima delle tre pause festive nei combattimenti, anche se venerdì il Cremlino ha affermato di rispettare la tregua. I precedenti cessate il fuoco hanno avuto risultati contrastanti, con ciascuna parte che accusava l’altra di violazioni, e finora uno sforzo di pace sostenuto dagli Stati Uniti ha prodotto pochi […]",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
+      "headline": "Il Pakistan interrompe le operazioni di Al Jazeera per la copertura dell'attacco alla mina Barrick",
+      "summary": "Il Pakistan ha interrotto le operazioni del mezzo di informazione del Qatar Al Jazeera nel paese per la sua copertura dell’attacco del 4 dicembre all’enorme progetto della miniera di rame e oro Reko Diq della Barrick Mining. L'attacco è stato rivendicato dai separatisti Baloch Liberation Front, in cui sono rimasti uccisi tre stranieri e cinque pakistani. Con ordinanza emessa […]",
       "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
       "body": [
-        "Russia e Ucraina si sono accusate a vicenda di molteplici violazioni della prima delle tre pause festive nei combattimenti, anche se venerdì il Cremlino ha affermato di rispettare la tregua. I precedenti cessate il fuoco hanno avuto risultati contrastanti, con ciascuna parte che accusava l’altra di violazioni, e finora uno sforzo di pace sostenuto dagli Stati Uniti ha prodotto pochi […]",
+        "Il Pakistan ha interrotto le operazioni del mezzo di informazione del Qatar Al Jazeera nel paese per la sua copertura dell’attacco del 4 dicembre all’enorme progetto della miniera di rame e oro Reko Diq della Barrick Mining. L'attacco è stato rivendicato dai separatisti Baloch Liberation Front, in cui sono rimasti uccisi tre stranieri e cinque pakistani. Con ordinanza emessa […]",
         "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
       ]
     },
     {
-      "id": "il-presidente-augura-a-cipro-pace-e-solida-5",
+      "id": "perch-pensiamo-che-il-vino-rosso-faccia-be-5",
+      "lead": false,
+      "category": "Immobiliare",
+      "city": "Nicosia",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/why-do-we-think-red-wine-is-good-for-our-health",
+      "headline": "Perché pensiamo che il vino rosso faccia bene alla salute?",
+      "summary": "Di Nicole Lee e Katinka van de Ven Il vino rosso contiene antiossidanti. I francesi lo bevono e, a quanto pare, hanno il cuore sano. Sicuramente c'è qualcosa in questo? Avviso spoiler: stiamo per far scoppiare quella bolla. Da qualche parte qui c’è un piccolo – piccolissimo – granello di verità. Il vino rosso contiene composti vegetali chiamati polifenoli, tra cui […]",
+      "takeaway": "Novità dal mercato immobiliare cipriota con focus su Nicosia: utile per chi sta valutando affitto o acquisto casa sull'isola.",
+      "body": [
+        "Di Nicole Lee e Katinka van de Ven Il vino rosso contiene antiossidanti. I francesi lo bevono e, a quanto pare, hanno il cuore sano. Sicuramente c'è qualcosa in questo? Avviso spoiler: stiamo per far scoppiare quella bolla. Da qualche parte qui c’è un piccolo – piccolissimo – granello di verità. Il vino rosso contiene composti vegetali chiamati polifenoli, tra cui […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "due-minorenni-sospettati-di-aggressione-al-6",
+      "lead": false,
+      "category": "Cronaca",
+      "city": "Limassol",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/two-minors-suspected-of-indecent-assault-on-15-year-old-girl",
+      "headline": "Due minorenni sospettati di aggressione al pudore contro una quindicenne",
+      "summary": "La polizia di Limassol sta indagando su un caso di aggressione al pudore contro una ragazza di 15 anni, con due minorenni sospettati di coinvolgimento nell'incidente di mercoledì notte. Secondo Sigma, l'incidente è avvenuto nella zona del porto vecchio mentre la ragazza passeggiava con gli amici. I due minorenni avrebbero molestato e aggredito in modo indecente il […]",
+      "takeaway": "Notizia di cronaca locale da Limassol riportata dalle testate cipriote nella rassegna quotidiana.",
+      "body": [
+        "La polizia di Limassol sta indagando su un caso di aggressione al pudore contro una ragazza di 15 anni, con due minorenni sospettati di coinvolgimento nell'incidente di mercoledì notte. Secondo Sigma, l'incidente è avvenuto nella zona del porto vecchio mentre la ragazza passeggiava con gli amici. I due minorenni avrebbero molestato e aggredito in modo indecente il […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "sette-arrestati-nelle-operazioni-di-polizi-7",
+      "lead": false,
+      "category": "Cronaca",
+      "city": "Nicosia",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/seven-arrested-in-christmas-night-police-operations",
+      "headline": "Sette arrestati nelle operazioni di polizia della notte di Natale",
+      "summary": "Sette persone sono state arrestate durante operazioni di polizia a livello nazionale la notte di Natale per vari reati, tra cui violazioni del codice stradale, possesso illegale di droga e possesso illegale di strumenti da scasso, ha detto la polizia sabato. Nella notte la polizia ha fermato 308 veicoli e controllato 1.209 conducenti e passeggeri, mentre le ispezioni in 38 locali non hanno evidenziato alcuna violazione. I controlli sulla viabilità sono risultati […]",
+      "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
+      "body": [
+        "Sette persone sono state arrestate durante operazioni di polizia a livello nazionale la notte di Natale per vari reati, tra cui violazioni del codice stradale, possesso illegale di droga e possesso illegale di strumenti da scasso, ha detto la polizia sabato. Nella notte la polizia ha fermato 308 veicoli e controllato 1.209 conducenti e passeggeri, mentre le ispezioni in 38 locali non hanno evidenziato alcuna violazione. I controlli sulla viabilità sono risultati […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "rinnovata-la-custodia-cautelare-per-due-so-8",
+      "lead": false,
+      "category": "Cronaca",
+      "city": "Nicosia",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/remand-renewed-for-two-suspects-in-nicosia-drugs-case",
+      "headline": "Rinnovata la custodia cautelare per due sospettati nel caso della droga a Nicosia",
+      "summary": "Venerdì il tribunale distrettuale di Nicosia ha rinnovato la custodia cautelare di due uomini, di 21 e 30 anni, per altri sei giorni in relazione a un caso riguardante il possesso e il trasporto illegali di esplosivi e armi offensive. I due sospettati sono comparsi davanti al tribunale la mattina di Natale, e il tribunale ha accolto la richiesta della polizia […]",
+      "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
+      "body": [
+        "Venerdì il tribunale distrettuale di Nicosia ha rinnovato la custodia cautelare di due uomini, di 21 e 30 anni, per altri sei giorni in relazione a un caso riguardante il possesso e il trasporto illegali di esplosivi e armi offensive. I due sospettati sono comparsi davanti al tribunale la mattina di Natale, e il tribunale ha accolto la richiesta della polizia […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "il-congo-afferma-che-il-bilancio-delle-vit-9",
+      "lead": false,
+      "category": "Cronaca",
+      "city": "Nicosia",
+      "date": "26 Dicembre 2026",
+      "readMin": 2,
+      "author": "Rassegna Stampa · via Cyprus Mail",
+      "sourceName": "Cyprus Mail",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/congo-says-ebola-outbreak-death-toll-tops-7000",
+      "headline": "Il Congo afferma che il bilancio delle vittime dell’epidemia di Ebola supera i 7.000",
+      "summary": "L’epidemia di Ebola nella Repubblica Democratica del Congo ha ucciso più di 7.000 persone, come hanno mostrato sabato i dati del governo, poiché la malattia supera gli sforzi di contenimento. La 17esima epidemia in Congo, la peggiore nella storia del paese, è stata dichiarata il 15 maggio ed è causata dalla specie Bundibugyo di Ebola, per la quale non esiste un vaccino approvato […]",
+      "takeaway": "Notizia di cronaca locale da Nicosia riportata dalle testate cipriote nella rassegna quotidiana.",
+      "body": [
+        "L’epidemia di Ebola nella Repubblica Democratica del Congo ha ucciso più di 7.000 persone, come hanno mostrato sabato i dati del governo, poiché la malattia supera gli sforzi di contenimento. La 17esima epidemia in Congo, la peggiore nella storia del paese, è stata dichiarata il 15 maggio ed è causata dalla specie Bundibugyo di Ebola, per la quale non esiste un vaccino approvato […]",
+        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
+      ]
+    },
+    {
+      "id": "i-vigili-del-fuoco-salvano-un-cavallo-intr-10",
       "lead": false,
       "category": "Vita & Eventi",
-      "city": "Nicosia",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Cyprus Mail",
-      "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/president-wishes-cyprus-peace-and-solidarity-this-christmas",
-      "headline": "Il Presidente augura a Cipro pace e solidarietà per questo Natale",
-      "summary": "Venerdì il presidente Nikos Christodoulides e il governo hanno rivolto al pubblico gli auguri di Natale, esprimendo speranza di pace, salute e solidarietà. “Possa il Natale portare amore, solidarietà e speranza in ogni casa, con salute e pace per ogni famiglia”, ha detto la presidenza in un post su X. Il messaggio, accompagnato da una registrazione dei bambini […]",
-      "takeaway": "Spunto utile per il tempo libero e la vita quotidiana della comunità italiana tra Nicosia e il resto dell'isola.",
-      "body": [
-        "Venerdì il presidente Nikos Christodoulides e il governo hanno rivolto al pubblico gli auguri di Natale, esprimendo speranza di pace, salute e solidarietà. “Possa il Natale portare amore, solidarietà e speranza in ogni casa, con salute e pace per ogni famiglia”, ha detto la presidenza in un post su X. Il messaggio, accompagnato da una registrazione dei bambini […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "il-villaggio-di-natale-propone-laboratori--6",
-      "lead": false,
-      "category": "Immobiliare",
-      "city": "Nicosia",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Cyprus Mail",
-      "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/christmas-village-offers-free-craft-workshops-for-children",
-      "headline": "Il Villaggio di Natale propone laboratori artigianali gratuiti per bambini",
-      "summary": "La settimana più festosa dell'anno è alle porte. I giorni fino alla fine dell'anno sono ricchi di acquisti dell'ultimo minuto, incontri, lunghe tavolate e spettacoli festivi. In mezzo a tutto ciò ci sono eventi allegri che diffondono l'allegria natalizia in tutta l'isola. Una serie di laboratori artigianali per bambini e adulti […]",
-      "takeaway": "Novità dal mercato immobiliare cipriota con focus su Nicosia: utile per chi sta valutando affitto o acquisto casa sull'isola.",
-      "body": [
-        "La settimana più festosa dell'anno è alle porte. I giorni fino alla fine dell'anno sono ricchi di acquisti dell'ultimo minuto, incontri, lunghe tavolate e spettacoli festivi. In mezzo a tutto ciò ci sono eventi allegri che diffondono l'allegria natalizia in tutta l'isola. Una serie di laboratori artigianali per bambini e adulti […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "donna-salvata-dal-frangiflutti-a-paphos-il-7",
-      "lead": false,
-      "category": "Cronaca",
       "city": "Paphos",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Philenews",
-      "sourceName": "Philenews",
-      "sourceUrl": "https://en.philenews.com/local/woman-rescued-breakwater-kato-paphos-christmas-day/",
-      "headline": "Donna salvata dal frangiflutti a Paphos il giorno di Natale",
-      "summary": "La polizia ha salvato una donna da un frangiflutti a Kato Paphos la mattina di Natale dopo che inizialmente si era rifiutata di collaborare con gli agenti. L'operazione, che ha coinvolto la polizia di Paphos e la polizia portuale e marittima, è iniziata intorno alle 10 presso un frangiflutti tra i bagni municipali e la spiaggia SODAP. La donna è stata ritrovata completamente vestita sul frangiflutti, […]",
-      "takeaway": "Notizia di cronaca locale da Paphos riportata dalle testate cipriote nella rassegna quotidiana.",
-      "body": [
-        "La polizia ha salvato una donna da un frangiflutti a Kato Paphos la mattina di Natale dopo che inizialmente si era rifiutata di collaborare con gli agenti. L'operazione, che ha coinvolto la polizia di Paphos e la polizia portuale e marittima, è iniziata intorno alle 10 presso un frangiflutti tra i bagni municipali e la spiaggia SODAP. La donna è stata ritrovata completamente vestita sul frangiflutti, […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Philenews. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "il-presidente-della-finlandia-afferma-che--8",
-      "lead": false,
-      "category": "Immobiliare",
-      "city": "Nicosia",
-      "date": "25 Dicembre 2026",
+      "date": "26 Dicembre 2026",
       "readMin": 2,
       "author": "Rassegna Stampa · via Cyprus Mail",
       "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/finlands-president-says-object-shot-down-in-finland-was-a-russian-cruise-missile",
-      "headline": "Il presidente della Finlandia afferma che l'oggetto abbattuto in Finlandia era un missile da crociera russo",
-      "summary": "Si ritiene che l'oggetto volante senza pilota abbattuto nello spazio aereo finlandese due giorni fa sia stato un missile da crociera russo lanciato da un aereo, ha detto venerdì il presidente finlandese Alexander Stubb. Se confermato, si tratterebbe del primo abbattimento di un missile da crociera russo nella regione nordico-baltica durante la guerra in Ucraina, anche se […]",
-      "takeaway": "Novità dal mercato immobiliare cipriota con focus su Nicosia: utile per chi sta valutando affitto o acquisto casa sull'isola.",
+      "sourceUrl": "https://cyprus-mail.com/2026/12/26/firefighters-rescue-trapped-horse-in-paphos-village",
+      "headline": "I vigili del fuoco salvano un cavallo intrappolato nel villaggio di Paphos",
+      "summary": "I vigili del fuoco hanno salvato un cavallo rimasto intrappolato nel villaggio di Lysos, nel distretto di Paphos, il giorno di Natale. Il portavoce dei vigili del fuoco Andreas Kettis ha detto in un post su X che una squadra di soccorso e un veicolo della stazione dei vigili del fuoco di Polis Chrysochous sono stati inviati sul posto venerdì alle 12.08. Più tardi nel […]",
+      "takeaway": "Spunto utile per il tempo libero e la vita quotidiana della comunità italiana tra Paphos e il resto dell'isola.",
       "body": [
-        "Si ritiene che l'oggetto volante senza pilota abbattuto nello spazio aereo finlandese due giorni fa sia stato un missile da crociera russo lanciato da un aereo, ha detto venerdì il presidente finlandese Alexander Stubb. Se confermato, si tratterebbe del primo abbattimento di un missile da crociera russo nella regione nordico-baltica durante la guerra in Ucraina, anche se […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "donna-salvata-dal-frangiflutti-a-paphos-9",
-      "lead": false,
-      "category": "Cronaca",
-      "city": "Paphos",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Cyprus Mail",
-      "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/woman-rescued-from-breakwater-in-paphos",
-      "headline": "Donna salvata dal frangiflutti a Paphos",
-      "summary": "Una donna è stata salvata dalla polizia marittima la mattina di Natale dopo essere rimasta bloccata su un frangiflutti tra la spiaggia municipale di Paphos e la spiaggia di Sodap a Kato Paphos. L'operazione di salvataggio è iniziata poco dopo le 10, quando la donna si è trovata nell'impossibilità di tornare a riva in circostanze che rimangono poco chiare. Due bagnini, uno della Sodap […]",
-      "takeaway": "Notizia di cronaca locale da Paphos riportata dalle testate cipriote nella rassegna quotidiana.",
-      "body": [
-        "Una donna è stata salvata dalla polizia marittima la mattina di Natale dopo essere rimasta bloccata su un frangiflutti tra la spiaggia municipale di Paphos e la spiaggia di Sodap a Kato Paphos. L'operazione di salvataggio è iniziata poco dopo le 10, quando la donna si è trovata nell'impossibilità di tornare a riva in circostanze che rimangono poco chiare. Due bagnini, uno della Sodap […]",
-        "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
-      ]
-    },
-    {
-      "id": "papa-leone-lancia-l-allarme-sull-intellige-10",
-      "lead": false,
-      "category": "Economia",
-      "city": "Nicosia",
-      "date": "25 Dicembre 2026",
-      "readMin": 2,
-      "author": "Rassegna Stampa · via Cyprus Mail",
-      "sourceName": "Cyprus Mail",
-      "sourceUrl": "https://cyprus-mail.com/2026/12/25/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
-      "headline": "Papa Leone lancia l'allarme sull'intelligenza artificiale nel sermone di Natale",
-      "summary": "Papa Leone ha esortato il mondo, in un fervente messaggio natalizio venerdì, a “svegliarsi” sui rischi dell’intelligenza artificiale e sulla sofferenza umana in Ucraina e Gaza. Leo, che ha aspramente criticato la direzione della leadership globale e posto le preoccupazioni sull’intelligenza artificiale al centro dei suoi 19 mesi di pontificato, ha affermato che il ritmo dell’evoluzione tecnologica […]",
-      "takeaway": "Aggiornamento economico rilevante per chi lavora o investe a Cipro (Nicosia): consulta l'articolo originale per tutti i dettagli e i dati completi.",
-      "body": [
-        "Papa Leone ha esortato il mondo, in un fervente messaggio natalizio venerdì, a “svegliarsi” sui rischi dell’intelligenza artificiale e sulla sofferenza umana in Ucraina e Gaza. Leo, che ha aspramente criticato la direzione della leadership globale e posto le preoccupazioni sull’intelligenza artificiale al centro dei suoi 19 mesi di pontificato, ha affermato che il ritmo dell’evoluzione tecnologica […]",
+        "I vigili del fuoco hanno salvato un cavallo rimasto intrappolato nel villaggio di Lysos, nel distretto di Paphos, il giorno di Natale. Il portavoce dei vigili del fuoco Andreas Kettis ha detto in un post su X che una squadra di soccorso e un veicolo della stazione dei vigili del fuoco di Polis Chrysochous sono stati inviati sul posto venerdì alle 12.08. Più tardi nel […]",
         "Notizia selezionata automaticamente dalla rassegna quotidiana di Cyprus Mail. Usa il collegamento \"Apri fonte originale\" in alto per leggere il testo completo sul portale cipriota."
       ]
     }
